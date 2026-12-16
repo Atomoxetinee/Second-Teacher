@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "u01-01",
+    "unit_id": "u01",
+    "en": "introduce yourself",
+    "ru": "представиться",
+    "prompt_ru": "представиться (выражение, начинается на i)",
+    "answers": [
+      "introduce yourself"
+    ],
+    "example_en": "Please introduce yourself to the group.",
+    "example_ru": "Пожалуйста, представься группе.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u01-02",
+    "unit_id": "u01",
+    "en": "shake hands",
+    "ru": "пожать руки",
+    "prompt_ru": "пожать руки (выражение, начинается на s)",
+    "answers": [
+      "shake hands"
+    ],
+    "example_en": "They shake hands before the match.",
+    "example_ru": "Перед матчем они пожимают друг другу руки.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u01-03",
+    "unit_id": "u01",
+    "en": "make eye contact",
+    "ru": "установить зрительный контакт",
+    "prompt_ru": "установить зрительный контакт (выражение, начинается на m)",
+    "answers": [
+      "make eye contact"
+    ],
+    "example_en": "Try to make eye contact when you speak.",
+    "example_ru": "Когда говоришь, старайся смотреть собеседнику в глаза.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u01-04",
+    "unit_id": "u01",
+    "en": "body language",
+    "ru": "язык тела",
+    "prompt_ru": "язык тела (выражение, начинается на b)",
+    "answers": [
+      "body language"
+    ],
+    "example_en": "Body language can show how you feel.",
+    "example_ru": "Язык тела может показать, что ты чувствуешь.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u01-05",
+    "unit_id": "u01",
+    "en": "nod",
+    "ru": "кивнуть",
+    "prompt_ru": "кивнуть (слово на n)",
+    "answers": [
+      "nod"
+    ],
+    "example_en": "Nod if you agree with me.",
+    "example_ru": "Кивни, если согласен со мной.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u01-06",
+    "unit_id": "u01",
+    "en": "gesture",
+    "ru": "жест",
+    "prompt_ru": "жест (слово на g)",
+    "answers": [
+      "gesture"
+    ],
+    "example_en": "This gesture means different things in different countries.",
+    "example_ru": "Этот жест означает разные вещи в разных странах.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-07",
+    "unit_id": "u01",
+    "en": "polite",
+    "ru": "вежливый",
+    "prompt_ru": "вежливый (слово на p)",
+    "answers": [
+      "polite"
+    ],
+    "example_en": "She was polite to every guest.",
+    "example_ru": "Она была вежлива с каждым гостем.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u01-08",
+    "unit_id": "u01",
+    "en": "shy",
+    "ru": "застенчивый",
+    "prompt_ru": "застенчивый (слово на s)",
+    "answers": [
+      "shy"
+    ],
+    "example_en": "I feel shy around new people.",
+    "example_ru": "Я стесняюсь в компании незнакомых людей.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u01-09",
+    "unit_id": "u01",
+    "en": "outgoing",
+    "ru": "общительный",
+    "prompt_ru": "общительный (слово на o)",
+    "answers": [
+      "outgoing"
+    ],
+    "example_en": "My cousin is outgoing and makes friends easily.",
+    "example_ru": "Мой двоюродный брат общительный и легко заводит друзей.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u01-10",
+    "unit_id": "u01",
+    "en": "first impression",
+    "ru": "первое впечатление",
+    "prompt_ru": "первое впечатление (выражение, начинается на f)",
+    "answers": [
+      "first impression"
+    ],
+    "example_en": "A smile can make a good first impression.",
+    "example_ru": "Улыбка может создать хорошее первое впечатление.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u02-01",
+    "unit_id": "u02",
+    "en": "ingredient",
+    "ru": "ингредиент",
+    "prompt_ru": "ингредиент (слово на i)",
+    "answers": [
+      "ingredient"
+    ],
+    "example_en": "An egg is the last ingredient we need.",
+    "example_ru": "Яйцо — последний ингредиент, который нам нужен.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-02",
+    "unit_id": "u02",
+    "en": "slice",
+    "ru": "ломтик",
+    "prompt_ru": "ломтик (слово на s)",
+    "answers": [
+      "slice"
+    ],
+    "example_en": "Would you like a slice of bread?",
+    "example_ru": "Хочешь ломтик хлеба?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-03",
+    "unit_id": "u02",
+    "en": "boil",
+    "ru": "варить в кипящей воде",
+    "prompt_ru": "варить в кипящей воде (слово на b)",
+    "answers": [
+      "boil"
+    ],
+    "example_en": "Boil the potatoes for fifteen minutes.",
+    "example_ru": "Вари картофель пятнадцать минут.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u02-04",
+    "unit_id": "u02",
+    "en": "stir",
+    "ru": "помешивать",
+    "prompt_ru": "помешивать (слово на s)",
+    "answers": [
+      "stir"
+    ],
+    "example_en": "Stir the soup with a wooden spoon.",
+    "example_ru": "Помешивай суп деревянной ложкой.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u02-05",
+    "unit_id": "u02",
+    "en": "recipe",
+    "ru": "рецепт блюда",
+    "prompt_ru": "рецепт блюда (слово на r)",
+    "answers": [
+      "recipe"
+    ],
+    "example_en": "This recipe uses only four ingredients.",
+    "example_ru": "В этом рецепте всего четыре ингредиента.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-06",
+    "unit_id": "u02",
+    "en": "balanced diet",
+    "ru": "сбалансированный рацион",
+    "prompt_ru": "сбалансированный рацион (выражение, начинается на b)",
+    "answers": [
+      "balanced diet"
+    ],
+    "example_en": "A balanced diet includes a variety of foods.",
+    "example_ru": "Сбалансированный рацион включает разные продукты.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u02-07",
+    "unit_id": "u02",
+    "en": "shopping basket",
+    "ru": "корзина для покупок",
+    "prompt_ru": "корзина для покупок (выражение, начинается на s)",
+    "answers": [
+      "shopping basket"
+    ],
+    "example_en": "I put some apples in my shopping basket.",
+    "example_ru": "Я положил несколько яблок в корзину для покупок.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u02-08",
+    "unit_id": "u02",
+    "en": "receipt",
+    "ru": "кассовый чек",
+    "prompt_ru": "кассовый чек (слово на r)",
+    "answers": [
+      "receipt"
+    ],
+    "example_en": "Keep the receipt in case the shoes do not fit.",
+    "example_ru": "Сохрани чек на случай, если обувь не подойдёт.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-09",
+    "unit_id": "u02",
+    "en": "discount",
+    "ru": "скидка",
+    "prompt_ru": "скидка (слово на d)",
+    "answers": [
+      "discount"
+    ],
+    "example_en": "Students get a ten per cent discount here.",
+    "example_ru": "Студенты получают здесь скидку десять процентов.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-10",
+    "unit_id": "u02",
+    "en": "checkout",
+    "ru": "касса в супермаркете",
+    "prompt_ru": "касса в супермаркете (слово на c)",
+    "answers": [
+      "checkout"
+    ],
+    "example_en": "There was a long queue at the checkout.",
+    "example_ru": "У кассы была длинная очередь.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-01",
+    "unit_id": "u03",
+    "en": "inventor",
+    "ru": "изобретатель",
+    "prompt_ru": "изобретатель (слово на i)",
+    "answers": [
+      "inventor"
+    ],
+    "example_en": "The inventor built a small model first.",
+    "example_ru": "Сначала изобретатель построил небольшую модель.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-02",
+    "unit_id": "u03",
+    "en": "discovery",
+    "ru": "открытие",
+    "prompt_ru": "открытие (слово на d)",
+    "answers": [
+      "discovery"
+    ],
+    "example_en": "Her discovery helped us understand the ocean.",
+    "example_ru": "Её открытие помогло нам лучше понять океан.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-03",
+    "unit_id": "u03",
+    "en": "carry out an experiment",
+    "ru": "провести эксперимент",
+    "prompt_ru": "провести эксперимент (выражение, начинается на c)",
+    "answers": [
+      "carry out an experiment"
+    ],
+    "example_en": "We will carry out an experiment in class.",
+    "example_ru": "Мы проведём эксперимент на уроке.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u03-04",
+    "unit_id": "u03",
+    "en": "laboratory",
+    "ru": "лаборатория",
+    "prompt_ru": "лаборатория (слово на l)",
+    "answers": [
+      "laboratory"
+    ],
+    "example_en": "The samples are kept in a laboratory.",
+    "example_ru": "Образцы хранятся в лаборатории.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-05",
+    "unit_id": "u03",
+    "en": "research",
+    "ru": "научное исследование",
+    "prompt_ru": "научное исследование (слово на r)",
+    "answers": [
+      "research"
+    ],
+    "example_en": "His research focuses on how plants grow.",
+    "example_ru": "Его исследование посвящено тому, как растут растения.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-06",
+    "unit_id": "u03",
+    "en": "observe",
+    "ru": "наблюдать за объектом",
+    "prompt_ru": "наблюдать за объектом (слово на o)",
+    "answers": [
+      "observe"
+    ],
+    "example_en": "Use a telescope to observe the Moon.",
+    "example_ru": "Используй телескоп, чтобы наблюдать за Луной.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u03-07",
+    "unit_id": "u03",
+    "en": "evidence",
+    "ru": "доказательства как совокупность данных",
+    "prompt_ru": "доказательства как совокупность данных (слово на e)",
+    "answers": [
+      "evidence"
+    ],
+    "example_en": "The team found evidence of water under the ice.",
+    "example_ru": "Команда нашла доказательства наличия воды подо льдом.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-08",
+    "unit_id": "u03",
+    "en": "device",
+    "ru": "устройство",
+    "prompt_ru": "устройство (слово на d)",
+    "answers": [
+      "device"
+    ],
+    "example_en": "This device measures the temperature.",
+    "example_ru": "Это устройство измеряет температуру.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-09",
+    "unit_id": "u03",
+    "en": "measure",
+    "ru": "измерять",
+    "prompt_ru": "измерять (слово на m)",
+    "answers": [
+      "measure"
+    ],
+    "example_en": "We measure the length of each leaf.",
+    "example_ru": "Мы измеряем длину каждого листа.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u03-10",
+    "unit_id": "u03",
+    "en": "solve a problem",
+    "ru": "решить задачу или проблему",
+    "prompt_ru": "решить задачу или проблему (выражение, начинается на s)",
+    "answers": [
+      "solve a problem"
+    ],
+    "example_en": "They worked together to solve a problem.",
+    "example_ru": "Они вместе работали над решением задачи.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u04-01",
+    "unit_id": "u04",
+    "en": "self-esteem",
+    "ru": "самооценка",
+    "prompt_ru": "самооценка (слово на s)",
+    "answers": [
+      "self-esteem"
+    ],
+    "example_en": "Learning a new skill can improve your self-esteem.",
+    "example_ru": "Освоение нового навыка может повысить самооценку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-02",
+    "unit_id": "u04",
+    "en": "appearance",
+    "ru": "внешность",
+    "prompt_ru": "внешность (слово на a)",
+    "answers": [
+      "appearance"
+    ],
+    "example_en": "Try not to judge people by their appearance.",
+    "example_ru": "Старайся не судить о людях по внешности.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-03",
+    "unit_id": "u04",
+    "en": "feel confident",
+    "ru": "чувствовать себя уверенно",
+    "prompt_ru": "чувствовать себя уверенно (выражение, начинается на f)",
+    "answers": [
+      "feel confident"
+    ],
+    "example_en": "I feel confident in clothes I like.",
+    "example_ru": "Я чувствую себя уверенно в одежде, которая мне нравится.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u04-04",
+    "unit_id": "u04",
+    "en": "look alike",
+    "ru": "выглядеть похоже друг на друга",
+    "prompt_ru": "выглядеть похоже друг на друга (выражение, начинается на l)",
+    "answers": [
+      "look alike"
+    ],
+    "example_en": "The twins look alike but dress differently.",
+    "example_ru": "Близнецы похожи внешне, но одеваются по-разному.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u04-05",
+    "unit_id": "u04",
+    "en": "freckles",
+    "ru": "веснушки",
+    "prompt_ru": "веснушки (слово на f)",
+    "answers": [
+      "freckles"
+    ],
+    "example_en": "I have freckles across my nose.",
+    "example_ru": "У меня веснушки на носу.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-06",
+    "unit_id": "u04",
+    "en": "curly hair",
+    "ru": "кудрявые волосы",
+    "prompt_ru": "кудрявые волосы (выражение, начинается на c)",
+    "answers": [
+      "curly hair"
+    ],
+    "example_en": "My sister has short curly hair.",
+    "example_ru": "У моей сестры короткие кудрявые волосы.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u04-07",
+    "unit_id": "u04",
+    "en": "outfit",
+    "ru": "комплект одежды",
+    "prompt_ru": "комплект одежды (слово на o)",
+    "answers": [
+      "outfit"
+    ],
+    "example_en": "She chose a simple outfit for the party.",
+    "example_ru": "Она выбрала простой наряд для вечеринки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-08",
+    "unit_id": "u04",
+    "en": "try on",
+    "ru": "примерить одежду",
+    "prompt_ru": "примерить одежду (выражение, начинается на t)",
+    "answers": [
+      "try on"
+    ],
+    "example_en": "Can I try on these trousers?",
+    "example_ru": "Можно примерить эти брюки?",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u04-09",
+    "unit_id": "u04",
+    "en": "fit",
+    "ru": "подходить по размеру",
+    "prompt_ru": "подходить по размеру (слово на f)",
+    "answers": [
+      "fit"
+    ],
+    "example_en": "These boots fit me well.",
+    "example_ru": "Эти ботинки мне впору.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u04-10",
+    "unit_id": "u04",
+    "en": "suit",
+    "ru": "идти кому-либо об одежде или цвете",
+    "prompt_ru": "идти кому-либо об одежде или цвете (слово на s)",
+    "answers": [
+      "suit"
+    ],
+    "example_en": "Bright colours suit you.",
+    "example_ru": "Тебе идут яркие цвета.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u05-01",
+    "unit_id": "u05",
+    "en": "natural disaster",
+    "ru": "стихийное бедствие",
+    "prompt_ru": "стихийное бедствие (выражение, начинается на n)",
+    "answers": [
+      "natural disaster"
+    ],
+    "example_en": "A natural disaster can affect many towns.",
+    "example_ru": "Стихийное бедствие может затронуть много городов.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u05-02",
+    "unit_id": "u05",
+    "en": "earthquake",
+    "ru": "землетрясение",
+    "prompt_ru": "землетрясение (слово на e)",
+    "answers": [
+      "earthquake"
+    ],
+    "example_en": "The earthquake damaged several bridges.",
+    "example_ru": "Землетрясение повредило несколько мостов.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-03",
+    "unit_id": "u05",
+    "en": "flood",
+    "ru": "наводнение",
+    "prompt_ru": "наводнение (слово на f)",
+    "answers": [
+      "flood"
+    ],
+    "example_en": "The flood cut off the road to the village.",
+    "example_ru": "Наводнение отрезало дорогу к деревне.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-04",
+    "unit_id": "u05",
+    "en": "drought",
+    "ru": "засуха",
+    "prompt_ru": "засуха (слово на d)",
+    "answers": [
+      "drought"
+    ],
+    "example_en": "The crops died during the drought.",
+    "example_ru": "Урожай погиб во время засухи.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-05",
+    "unit_id": "u05",
+    "en": "wildfire",
+    "ru": "природный пожар",
+    "prompt_ru": "природный пожар (слово на w)",
+    "answers": [
+      "wildfire"
+    ],
+    "example_en": "The wildfire spread quickly in the wind.",
+    "example_ru": "Из-за ветра природный пожар быстро распространился.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-06",
+    "unit_id": "u05",
+    "en": "take shelter",
+    "ru": "укрыться от опасности",
+    "prompt_ru": "укрыться от опасности (выражение, начинается на t)",
+    "answers": [
+      "take shelter"
+    ],
+    "example_en": "We took shelter when the storm began.",
+    "example_ru": "Когда началась буря, мы укрылись.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u05-07",
+    "unit_id": "u05",
+    "en": "evacuate",
+    "ru": "эвакуировать",
+    "prompt_ru": "эвакуировать (слово на e)",
+    "answers": [
+      "evacuate"
+    ],
+    "example_en": "The police had to evacuate the village.",
+    "example_ru": "Полиции пришлось эвакуировать деревню.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u05-08",
+    "unit_id": "u05",
+    "en": "rescue team",
+    "ru": "спасательный отряд",
+    "prompt_ru": "спасательный отряд (выражение, начинается на r)",
+    "answers": [
+      "rescue team"
+    ],
+    "example_en": "A rescue team reached the village by boat.",
+    "example_ru": "Спасательный отряд добрался до деревни на лодке.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u05-09",
+    "unit_id": "u05",
+    "en": "power cut",
+    "ru": "отключение электричества по-британски",
+    "prompt_ru": "отключение электричества по-британски (выражение, начинается на p)",
+    "answers": [
+      "power cut",
+      "power outage"
+    ],
+    "example_en": "The street lights went out during the power cut.",
+    "example_ru": "Во время отключения электричества уличные фонари погасли.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u05-10",
+    "unit_id": "u05",
+    "en": "donate",
+    "ru": "жертвовать деньги или вещи",
+    "prompt_ru": "жертвовать деньги или вещи (слово на d)",
+    "answers": [
+      "donate"
+    ],
+    "example_en": "People can donate blankets to the shelter.",
+    "example_ru": "Люди могут пожертвовать приюту одеяла.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u06-01",
+    "unit_id": "u06",
+    "en": "exchange programme",
+    "ru": "программа обмена",
+    "prompt_ru": "программа обмена (выражение, начинается на e)",
+    "answers": [
+      "exchange programme"
+    ],
+    "example_en": "My brother joined an exchange programme in France.",
+    "example_ru": "Мой брат поехал во Францию по программе обмена.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u06-02",
+    "unit_id": "u06",
+    "en": "host family",
+    "ru": "принимающая семья",
+    "prompt_ru": "принимающая семья (выражение, начинается на h)",
+    "answers": [
+      "host family"
+    ],
+    "example_en": "Our host family showed us around the town.",
+    "example_ru": "Принимающая семья показала нам город.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u06-03",
+    "unit_id": "u06",
+    "en": "go abroad",
+    "ru": "поехать за границу",
+    "prompt_ru": "поехать за границу (выражение, начинается на g)",
+    "answers": [
+      "go abroad"
+    ],
+    "example_en": "I would like to go abroad next summer.",
+    "example_ru": "Я хотел бы поехать за границу следующим летом.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u06-04",
+    "unit_id": "u06",
+    "en": "guided tour",
+    "ru": "экскурсия с гидом",
+    "prompt_ru": "экскурсия с гидом (выражение, начинается на g)",
+    "answers": [
+      "guided tour"
+    ],
+    "example_en": "We booked a guided tour of the castle.",
+    "example_ru": "Мы забронировали экскурсию по замку с гидом.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u06-05",
+    "unit_id": "u06",
+    "en": "sightseeing",
+    "ru": "осмотр достопримечательностей",
+    "prompt_ru": "осмотр достопримечательностей (слово на s)",
+    "answers": [
+      "sightseeing"
+    ],
+    "example_en": "We spent Sunday sightseeing in York.",
+    "example_ru": "В воскресенье мы осматривали достопримечательности Йорка.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-06",
+    "unit_id": "u06",
+    "en": "accommodation",
+    "ru": "жильё на время поездки",
+    "prompt_ru": "жильё на время поездки (слово на a)",
+    "answers": [
+      "accommodation"
+    ],
+    "example_en": "We found cheap accommodation near the station.",
+    "example_ru": "Мы нашли недорогое жильё рядом с вокзалом.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-07",
+    "unit_id": "u06",
+    "en": "itinerary",
+    "ru": "маршрут с планом поездки",
+    "prompt_ru": "маршрут с планом поездки (слово на i)",
+    "answers": [
+      "itinerary"
+    ],
+    "example_en": "The museum is the first stop on our itinerary.",
+    "example_ru": "Музей — первая остановка на нашем маршруте.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-08",
+    "unit_id": "u06",
+    "en": "local customs",
+    "ru": "местные обычаи",
+    "prompt_ru": "местные обычаи (выражение, начинается на l)",
+    "answers": [
+      "local customs"
+    ],
+    "example_en": "Our guide told us about local customs.",
+    "example_ru": "Гид рассказал нам о местных обычаях.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u06-09",
+    "unit_id": "u06",
+    "en": "travel insurance",
+    "ru": "туристическая страховка",
+    "prompt_ru": "туристическая страховка (выражение, начинается на t)",
+    "answers": [
+      "travel insurance"
+    ],
+    "example_en": "Buy travel insurance before you leave.",
+    "example_ru": "Купи туристическую страховку до отъезда.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u06-10",
+    "unit_id": "u06",
+    "en": "get lost",
+    "ru": "заблудиться",
+    "prompt_ru": "заблудиться (выражение, начинается на g)",
+    "answers": [
+      "get lost"
+    ],
+    "example_en": "It is easy to get lost in the old town.",
+    "example_ru": "В старом городе легко заблудиться.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u07-01",
+    "unit_id": "u07",
+    "en": "revise",
+    "ru": "повторять материал перед экзаменом по-британски",
+    "prompt_ru": "повторять материал перед экзаменом по-британски (слово на r)",
+    "answers": [
+      "revise"
+    ],
+    "example_en": "I need to revise for my maths exam.",
+    "example_ru": "Мне надо повторить материал к экзамену по математике.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u07-02",
+    "unit_id": "u07",
+    "en": "assignment",
+    "ru": "задание от преподавателя",
+    "prompt_ru": "задание от преподавателя (слово на a)",
+    "answers": [
+      "assignment"
+    ],
+    "example_en": "Our history assignment is due on Monday.",
+    "example_ru": "Задание по истории нужно сдать к понедельнику.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-03",
+    "unit_id": "u07",
+    "en": "take notes",
+    "ru": "делать записи на уроке",
+    "prompt_ru": "делать записи на уроке (выражение, начинается на t)",
+    "answers": [
+      "take notes"
+    ],
+    "example_en": "I take notes during the lesson.",
+    "example_ru": "Я делаю записи на уроке.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u07-04",
+    "unit_id": "u07",
+    "en": "hand in",
+    "ru": "сдать выполненную работу",
+    "prompt_ru": "сдать выполненную работу (выражение, начинается на h)",
+    "answers": [
+      "hand in"
+    ],
+    "example_en": "Please hand in your work before lunch.",
+    "example_ru": "Пожалуйста, сдайте работу до обеда.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u07-05",
+    "unit_id": "u07",
+    "en": "deadline",
+    "ru": "крайний срок",
+    "prompt_ru": "крайний срок (слово на d)",
+    "answers": [
+      "deadline"
+    ],
+    "example_en": "The deadline for our project is Friday.",
+    "example_ru": "Крайний срок сдачи нашего проекта — пятница.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-06",
+    "unit_id": "u07",
+    "en": "online lesson",
+    "ru": "онлайн-урок",
+    "prompt_ru": "онлайн-урок (выражение, начинается на o)",
+    "answers": [
+      "online lesson"
+    ],
+    "example_en": "We had an online lesson on Tuesday.",
+    "example_ru": "Во вторник у нас был онлайн-урок.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u07-07",
+    "unit_id": "u07",
+    "en": "screen time",
+    "ru": "время перед экраном",
+    "prompt_ru": "время перед экраном (выражение, начинается на s)",
+    "answers": [
+      "screen time"
+    ],
+    "example_en": "I try to cut down on screen time before bed.",
+    "example_ru": "Перед сном я стараюсь меньше сидеть перед экраном.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u07-08",
+    "unit_id": "u07",
+    "en": "notification",
+    "ru": "уведомление на устройстве",
+    "prompt_ru": "уведомление на устройстве (слово на n)",
+    "answers": [
+      "notification"
+    ],
+    "example_en": "I turned off every notification during the lesson.",
+    "example_ru": "На время урока я отключил все уведомления.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-09",
+    "unit_id": "u07",
+    "en": "upload",
+    "ru": "загрузить файл на сайт",
+    "prompt_ru": "загрузить файл на сайт (слово на u)",
+    "answers": [
+      "upload"
+    ],
+    "example_en": "Upload your essay before Friday.",
+    "example_ru": "Загрузи своё эссе на сайт до пятницы.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u07-10",
+    "unit_id": "u07",
+    "en": "distract",
+    "ru": "отвлекать",
+    "prompt_ru": "отвлекать (слово на d)",
+    "answers": [
+      "distract"
+    ],
+    "example_en": "Text messages can distract you from your work.",
+    "example_ru": "Сообщения могут отвлекать от работы.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u08-01",
+    "unit_id": "u08",
+    "en": "take up a hobby",
+    "ru": "завести новое хобби",
+    "prompt_ru": "завести новое хобби (выражение, начинается на t)",
+    "answers": [
+      "take up a hobby"
+    ],
+    "example_en": "I decided to take up a hobby after school.",
+    "example_ru": "Я решил найти себе хобби для свободного времени после школы.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u08-02",
+    "unit_id": "u08",
+    "en": "rock climbing",
+    "ru": "скалолазание",
+    "prompt_ru": "скалолазание (выражение, начинается на r)",
+    "answers": [
+      "rock climbing"
+    ],
+    "example_en": "I tried rock climbing at a sports centre.",
+    "example_ru": "Я попробовал скалолазание в спортивном центре.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u08-03",
+    "unit_id": "u08",
+    "en": "ice climbing",
+    "ru": "ледолазание",
+    "prompt_ru": "ледолазание (выражение, начинается на i)",
+    "answers": [
+      "ice climbing"
+    ],
+    "example_en": "You need special equipment for ice climbing.",
+    "example_ru": "Для ледолазания нужно специальное снаряжение.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u08-04",
+    "unit_id": "u08",
+    "en": "underwater hockey",
+    "ru": "подводный хоккей",
+    "prompt_ru": "подводный хоккей (выражение, начинается на u)",
+    "answers": [
+      "underwater hockey"
+    ],
+    "example_en": "Our pool has an underwater hockey club.",
+    "example_ru": "В нашем бассейне есть секция подводного хоккея.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u08-05",
+    "unit_id": "u08",
+    "en": "sandboarding",
+    "ru": "катание на доске по песку",
+    "prompt_ru": "катание на доске по песку (слово на s)",
+    "answers": [
+      "sandboarding"
+    ],
+    "example_en": "We tried sandboarding on holiday.",
+    "example_ru": "На каникулах мы попробовали кататься на доске по песку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-06",
+    "unit_id": "u08",
+    "en": "equipment",
+    "ru": "снаряжение",
+    "prompt_ru": "снаряжение (слово на e)",
+    "answers": [
+      "equipment"
+    ],
+    "example_en": "The club provides all the equipment.",
+    "example_ru": "Клуб предоставляет всё снаряжение.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-07",
+    "unit_id": "u08",
+    "en": "spectator",
+    "ru": "зритель на соревновании",
+    "prompt_ru": "зритель на соревновании (слово на s)",
+    "answers": [
+      "spectator"
+    ],
+    "example_en": "Every spectator could see the finish line.",
+    "example_ru": "Каждый зритель видел финишную черту.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-08",
+    "unit_id": "u08",
+    "en": "coach",
+    "ru": "спортивный тренер",
+    "prompt_ru": "спортивный тренер (слово на c)",
+    "answers": [
+      "coach"
+    ],
+    "example_en": "Our coach taught us how to warm up.",
+    "example_ru": "Тренер научил нас разминаться.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-09",
+    "unit_id": "u08",
+    "en": "team sport",
+    "ru": "командный вид спорта",
+    "prompt_ru": "командный вид спорта (выражение, начинается на t)",
+    "answers": [
+      "team sport"
+    ],
+    "example_en": "Volleyball is a team sport.",
+    "example_ru": "Волейбол — командный вид спорта.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u08-10",
+    "unit_id": "u08",
+    "en": "practice session",
+    "ru": "тренировочное занятие",
+    "prompt_ru": "тренировочное занятие (выражение, начинается на p)",
+    "answers": [
+      "practice session"
+    ],
+    "example_en": "We have a practice session after school.",
+    "example_ru": "После школы у нас тренировка.",
+    "part_of_speech": "именное выражение"
+  }
+]

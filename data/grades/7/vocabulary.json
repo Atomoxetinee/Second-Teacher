@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "u01-01",
+    "unit_id": "u01",
+    "en": "lifestyle",
+    "ru": "образ жизни",
+    "prompt_ru": "образ жизни",
+    "answers": [
+      "lifestyle"
+    ],
+    "example_en": "An active lifestyle helps me sleep better.",
+    "example_ru": "Активный образ жизни помогает мне лучше спать.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-02",
+    "unit_id": "u01",
+    "en": "countryside",
+    "ru": "сельская местность",
+    "prompt_ru": "сельская местность (одно слово)",
+    "answers": [
+      "countryside"
+    ],
+    "example_en": "My grandparents live in the countryside.",
+    "example_ru": "Мои бабушка и дедушка живут в сельской местности.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-03",
+    "unit_id": "u01",
+    "en": "neighbourhood",
+    "ru": "район, в котором человек живёт",
+    "prompt_ru": "район, в котором человек живёт",
+    "answers": [
+      "neighbourhood"
+    ],
+    "example_en": "We often cycle around our neighbourhood.",
+    "example_ru": "Мы часто ездим на велосипеде по своему району.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-04",
+    "unit_id": "u01",
+    "en": "traffic jam",
+    "ru": "дорожная пробка",
+    "prompt_ru": "дорожная пробка",
+    "answers": [
+      "traffic jam"
+    ],
+    "example_en": "We were late because of a traffic jam.",
+    "example_ru": "Мы опоздали из-за пробки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-05",
+    "unit_id": "u01",
+    "en": "crowded",
+    "ru": "переполненный людьми",
+    "prompt_ru": "переполненный людьми",
+    "answers": [
+      "crowded"
+    ],
+    "example_en": "The bus was crowded after school.",
+    "example_ru": "После уроков автобус был переполнен.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u01-06",
+    "unit_id": "u01",
+    "en": "peaceful",
+    "ru": "спокойный, тихий",
+    "prompt_ru": "спокойный, тихий (о месте, слово на p)",
+    "answers": [
+      "peaceful"
+    ],
+    "example_en": "The village is peaceful at night.",
+    "example_ru": "Ночью в деревне спокойно.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u01-07",
+    "unit_id": "u01",
+    "en": "public transport",
+    "ru": "общественный транспорт",
+    "prompt_ru": "общественный транспорт",
+    "answers": [
+      "public transport"
+    ],
+    "example_en": "We use public transport to get to school.",
+    "example_ru": "Мы добираемся до школы на общественном транспорте.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-08",
+    "unit_id": "u01",
+    "en": "spend time",
+    "ru": "проводить время",
+    "prompt_ru": "проводить время",
+    "answers": [
+      "spend time"
+    ],
+    "example_en": "We spend time outdoors at the weekend.",
+    "example_ru": "По выходным мы проводим время на улице.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u01-09",
+    "unit_id": "u01",
+    "en": "cycle lane",
+    "ru": "велосипедная полоса на дороге",
+    "prompt_ru": "велосипедная полоса на дороге",
+    "answers": [
+      "cycle lane"
+    ],
+    "example_en": "There is a cycle lane near the park.",
+    "example_ru": "Рядом с парком есть велосипедная полоса.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-10",
+    "unit_id": "u01",
+    "en": "lock the door",
+    "ru": "запирать дверь",
+    "prompt_ru": "запирать дверь (выражение с lock)",
+    "answers": [
+      "lock the door"
+    ],
+    "example_en": "Don't forget to lock the door.",
+    "example_ru": "Не забудь запереть дверь.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u02-01",
+    "unit_id": "u02",
+    "en": "novel",
+    "ru": "роман",
+    "prompt_ru": "роман (литературный жанр)",
+    "answers": [
+      "novel"
+    ],
+    "example_en": "I'm reading a novel about two sisters.",
+    "example_ru": "Я читаю роман о двух сёстрах.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-02",
+    "unit_id": "u02",
+    "en": "plot",
+    "ru": "сюжет книги или фильма",
+    "prompt_ru": "сюжет книги или фильма",
+    "answers": [
+      "plot"
+    ],
+    "example_en": "The plot was easy to follow.",
+    "example_ru": "За сюжетом было легко следить.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-03",
+    "unit_id": "u02",
+    "en": "character",
+    "ru": "персонаж произведения",
+    "prompt_ru": "персонаж произведения",
+    "answers": [
+      "character"
+    ],
+    "example_en": "My favourite character is the old sailor.",
+    "example_ru": "Мой любимый персонаж — старый моряк.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-04",
+    "unit_id": "u02",
+    "en": "author",
+    "ru": "автор книги",
+    "prompt_ru": "автор книги",
+    "answers": [
+      "author"
+    ],
+    "example_en": "Who is the author of this book?",
+    "example_ru": "Кто автор этой книги?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-05",
+    "unit_id": "u02",
+    "en": "chapter",
+    "ru": "глава книги",
+    "prompt_ru": "глава книги",
+    "answers": [
+      "chapter"
+    ],
+    "example_en": "I read one chapter before bed.",
+    "example_ru": "Перед сном я прочитал одну главу.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-06",
+    "unit_id": "u02",
+    "en": "mystery",
+    "ru": "тайна, которую нужно разгадать",
+    "prompt_ru": "тайна, которую нужно разгадать",
+    "answers": [
+      "mystery"
+    ],
+    "example_en": "The missing letter was a mystery.",
+    "example_ru": "Исчезновение письма оставалось загадкой.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-07",
+    "unit_id": "u02",
+    "en": "folk tale",
+    "ru": "народная сказка",
+    "prompt_ru": "народная сказка",
+    "answers": [
+      "folk tale"
+    ],
+    "example_en": "My grandfather told us a folk tale.",
+    "example_ru": "Дедушка рассказал нам народную сказку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-08",
+    "unit_id": "u02",
+    "en": "adventure",
+    "ru": "приключение",
+    "prompt_ru": "приключение",
+    "answers": [
+      "adventure"
+    ],
+    "example_en": "Their adventure began on a rainy day.",
+    "example_ru": "Их приключение началось в дождливый день.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-09",
+    "unit_id": "u02",
+    "en": "clue",
+    "ru": "улика или зацепка в расследовании",
+    "prompt_ru": "улика или зацепка в расследовании",
+    "answers": [
+      "clue"
+    ],
+    "example_en": "The detective found a clue by the gate.",
+    "example_ru": "Детектив нашёл улику у ворот.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-10",
+    "unit_id": "u02",
+    "en": "ending",
+    "ru": "концовка рассказа или фильма",
+    "prompt_ru": "концовка рассказа или фильма",
+    "answers": [
+      "ending"
+    ],
+    "example_en": "The ending made us laugh.",
+    "example_ru": "Концовка нас рассмешила.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-01",
+    "unit_id": "u03",
+    "en": "appearance",
+    "ru": "внешность",
+    "prompt_ru": "внешность (одно слово)",
+    "answers": [
+      "appearance"
+    ],
+    "example_en": "The writer describes the girl's appearance.",
+    "example_ru": "Писатель описывает внешность девочки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-02",
+    "unit_id": "u03",
+    "en": "personality",
+    "ru": "характер человека",
+    "prompt_ru": "характер человека (отличительные черты, слово на p)",
+    "answers": [
+      "personality"
+    ],
+    "example_en": "Ella has a friendly personality.",
+    "example_ru": "Элла дружелюбна по характеру.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-03",
+    "unit_id": "u03",
+    "en": "generous",
+    "ru": "щедрый",
+    "prompt_ru": "щедрый",
+    "answers": [
+      "generous"
+    ],
+    "example_en": "Our neighbour is generous with his time.",
+    "example_ru": "Наш сосед щедро делится своим временем.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u03-04",
+    "unit_id": "u03",
+    "en": "patient",
+    "ru": "терпеливый",
+    "prompt_ru": "терпеливый (прилагательное)",
+    "answers": [
+      "patient"
+    ],
+    "example_en": "Be patient with younger children.",
+    "example_ru": "Будь терпелив с младшими детьми.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u03-05",
+    "unit_id": "u03",
+    "en": "determined",
+    "ru": "целеустремлённый, решительно настроенный",
+    "prompt_ru": "целеустремлённый, решительно настроенный",
+    "answers": [
+      "determined"
+    ],
+    "example_en": "She is determined to finish the race.",
+    "example_ru": "Она твёрдо решила добежать до финиша.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u03-06",
+    "unit_id": "u03",
+    "en": "shy",
+    "ru": "застенчивый",
+    "prompt_ru": "застенчивый",
+    "answers": [
+      "shy"
+    ],
+    "example_en": "I was shy on my first day.",
+    "example_ru": "В первый день я стеснялся.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u03-07",
+    "unit_id": "u03",
+    "en": "talented",
+    "ru": "талантливый",
+    "prompt_ru": "талантливый",
+    "answers": [
+      "talented"
+    ],
+    "example_en": "She is a talented young pianist.",
+    "example_ru": "Она талантливая юная пианистка.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u03-08",
+    "unit_id": "u03",
+    "en": "achievement",
+    "ru": "достижение",
+    "prompt_ru": "достижение",
+    "answers": [
+      "achievement"
+    ],
+    "example_en": "Winning the match was a great achievement.",
+    "example_ru": "Победа в матче была большим достижением.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-09",
+    "unit_id": "u03",
+    "en": "admire",
+    "ru": "восхищаться кем-либо",
+    "prompt_ru": "восхищаться кем-либо",
+    "answers": [
+      "admire"
+    ],
+    "example_en": "I admire my sister for her courage.",
+    "example_ru": "Я восхищаюсь смелостью сестры.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u03-10",
+    "unit_id": "u03",
+    "en": "curly",
+    "ru": "кудрявый",
+    "prompt_ru": "кудрявый (прилагательное о волосах)",
+    "answers": [
+      "curly"
+    ],
+    "example_en": "He has short, curly hair.",
+    "example_ru": "У него короткие кудрявые волосы.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u04-01",
+    "unit_id": "u04",
+    "en": "headline",
+    "ru": "заголовок новости",
+    "prompt_ru": "заголовок новости",
+    "answers": [
+      "headline"
+    ],
+    "example_en": "The headline caught my attention.",
+    "example_ru": "Заголовок привлёк моё внимание.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-02",
+    "unit_id": "u04",
+    "en": "reporter",
+    "ru": "репортёр",
+    "prompt_ru": "репортёр",
+    "answers": [
+      "reporter"
+    ],
+    "example_en": "A reporter spoke to the players after the match.",
+    "example_ru": "После матча репортёр поговорил с игроками.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-03",
+    "unit_id": "u04",
+    "en": "interview",
+    "ru": "интервью",
+    "prompt_ru": "интервью",
+    "answers": [
+      "interview"
+    ],
+    "example_en": "I heard an interview with the singer.",
+    "example_ru": "Я услышал интервью с певцом.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-04",
+    "unit_id": "u04",
+    "en": "article",
+    "ru": "статья в газете или журнале",
+    "prompt_ru": "статья в газете или журнале",
+    "answers": [
+      "article"
+    ],
+    "example_en": "The article is about school lunches.",
+    "example_ru": "Статья посвящена школьным обедам.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-05",
+    "unit_id": "u04",
+    "en": "front page",
+    "ru": "первая полоса газеты",
+    "prompt_ru": "первая полоса газеты",
+    "answers": [
+      "front page"
+    ],
+    "example_en": "The story appeared on the front page.",
+    "example_ru": "Эта новость появилась на первой полосе.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-06",
+    "unit_id": "u04",
+    "en": "local news",
+    "ru": "местные новости",
+    "prompt_ru": "местные новости",
+    "answers": [
+      "local news"
+    ],
+    "example_en": "We heard about the fire on the local news.",
+    "example_ru": "О пожаре мы услышали в местных новостях.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-07",
+    "unit_id": "u04",
+    "en": "magazine",
+    "ru": "журнал",
+    "prompt_ru": "журнал (периодическое издание)",
+    "answers": [
+      "magazine"
+    ],
+    "example_en": "I got a science magazine for my birthday.",
+    "example_ru": "На день рождения мне подарили научный журнал.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-08",
+    "unit_id": "u04",
+    "en": "publish",
+    "ru": "публиковать",
+    "prompt_ru": "публиковать",
+    "answers": [
+      "publish"
+    ],
+    "example_en": "They publish a new issue every month.",
+    "example_ru": "Они выпускают новый номер каждый месяц.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u04-09",
+    "unit_id": "u04",
+    "en": "witness",
+    "ru": "свидетель события",
+    "prompt_ru": "свидетель события",
+    "answers": [
+      "witness"
+    ],
+    "example_en": "A witness saw the car leave.",
+    "example_ru": "Свидетель видел, как машина уехала.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-10",
+    "unit_id": "u04",
+    "en": "survey",
+    "ru": "опрос",
+    "prompt_ru": "опрос",
+    "answers": [
+      "survey"
+    ],
+    "example_en": "Our class took part in a survey.",
+    "example_ru": "Наш класс принял участие в опросе.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-01",
+    "unit_id": "u05",
+    "en": "predict",
+    "ru": "предсказывать",
+    "prompt_ru": "предсказывать",
+    "answers": [
+      "predict"
+    ],
+    "example_en": "Can you predict what will happen next?",
+    "example_ru": "Можешь предсказать, что будет дальше?",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u05-02",
+    "unit_id": "u05",
+    "en": "invention",
+    "ru": "изобретение",
+    "prompt_ru": "изобретение",
+    "answers": [
+      "invention"
+    ],
+    "example_en": "This invention makes life easier.",
+    "example_ru": "Это изобретение упрощает жизнь.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-03",
+    "unit_id": "u05",
+    "en": "gadget",
+    "ru": "гаджет",
+    "prompt_ru": "гаджет",
+    "answers": [
+      "gadget"
+    ],
+    "example_en": "This small gadget measures the temperature.",
+    "example_ru": "Этот маленький гаджет измеряет температуру.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-04",
+    "unit_id": "u05",
+    "en": "device",
+    "ru": "устройство",
+    "prompt_ru": "устройство (техническое, слово на d)",
+    "answers": [
+      "device"
+    ],
+    "example_en": "This device is easy to use.",
+    "example_ru": "Этим устройством легко пользоваться.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-05",
+    "unit_id": "u05",
+    "en": "screen",
+    "ru": "экран",
+    "prompt_ru": "экран",
+    "answers": [
+      "screen"
+    ],
+    "example_en": "Do not touch the screen with wet hands.",
+    "example_ru": "Не трогай экран мокрыми руками.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-06",
+    "unit_id": "u05",
+    "en": "battery",
+    "ru": "батарея или аккумулятор устройства",
+    "prompt_ru": "батарея или аккумулятор устройства",
+    "answers": [
+      "battery"
+    ],
+    "example_en": "My phone battery is nearly empty.",
+    "example_ru": "Аккумулятор моего телефона почти разрядился.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-07",
+    "unit_id": "u05",
+    "en": "charge",
+    "ru": "заряжать телефон или аккумулятор",
+    "prompt_ru": "заряжать телефон или аккумулятор",
+    "answers": [
+      "charge"
+    ],
+    "example_en": "I need to charge my phone.",
+    "example_ru": "Мне нужно зарядить телефон.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u05-08",
+    "unit_id": "u05",
+    "en": "wireless",
+    "ru": "беспроводной",
+    "prompt_ru": "беспроводной",
+    "answers": [
+      "wireless"
+    ],
+    "example_en": "I bought wireless headphones.",
+    "example_ru": "Я купил беспроводные наушники.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u05-09",
+    "unit_id": "u05",
+    "en": "robot",
+    "ru": "робот",
+    "prompt_ru": "робот",
+    "answers": [
+      "robot"
+    ],
+    "example_en": "A robot can do the same job many times.",
+    "example_ru": "Робот может выполнять одну и ту же работу много раз.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-10",
+    "unit_id": "u05",
+    "en": "virtual reality",
+    "ru": "виртуальная реальность",
+    "prompt_ru": "виртуальная реальность",
+    "answers": [
+      "virtual reality"
+    ],
+    "example_en": "We tried virtual reality at the museum.",
+    "example_ru": "В музее мы попробовали виртуальную реальность.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-01",
+    "unit_id": "u06",
+    "en": "theme park",
+    "ru": "тематический парк развлечений",
+    "prompt_ru": "тематический парк развлечений",
+    "answers": [
+      "theme park"
+    ],
+    "example_en": "We spent the whole day at the theme park.",
+    "example_ru": "Мы провели весь день в тематическом парке развлечений.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-02",
+    "unit_id": "u06",
+    "en": "roller coaster",
+    "ru": "американские горки",
+    "prompt_ru": "американские горки",
+    "answers": [
+      "roller coaster"
+    ],
+    "example_en": "My brother loved the roller coaster.",
+    "example_ru": "Брату очень понравились американские горки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-03",
+    "unit_id": "u06",
+    "en": "queue",
+    "ru": "очередь людей",
+    "prompt_ru": "очередь людей (британское слово)",
+    "answers": [
+      "queue"
+    ],
+    "example_en": "There was a long queue at the entrance.",
+    "example_ru": "У входа была длинная очередь.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-04",
+    "unit_id": "u06",
+    "en": "admission",
+    "ru": "вход",
+    "prompt_ru": "вход (в объявлении о плате за вход, слово на a)",
+    "answers": [
+      "admission"
+    ],
+    "example_en": "Admission is free for children under five.",
+    "example_ru": "Для детей до пяти лет вход бесплатный.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-05",
+    "unit_id": "u06",
+    "en": "summer camp",
+    "ru": "летний лагерь",
+    "prompt_ru": "летний лагерь",
+    "answers": [
+      "summer camp"
+    ],
+    "example_en": "I met three friends at summer camp.",
+    "example_ru": "Я познакомился с тремя друзьями в летнем лагере.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-06",
+    "unit_id": "u06",
+    "en": "campfire",
+    "ru": "костёр в лагере",
+    "prompt_ru": "костёр в лагере",
+    "answers": [
+      "campfire"
+    ],
+    "example_en": "We sang songs around the campfire.",
+    "example_ru": "Мы пели песни у костра.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-07",
+    "unit_id": "u06",
+    "en": "outdoor",
+    "ru": "на свежем воздухе",
+    "prompt_ru": "на свежем воздухе (прилагательное перед существительным)",
+    "answers": [
+      "outdoor"
+    ],
+    "example_en": "We play outdoor games when it is sunny.",
+    "example_ru": "В солнечную погоду мы играем на улице.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u06-08",
+    "unit_id": "u06",
+    "en": "exciting",
+    "ru": "захватывающий",
+    "prompt_ru": "захватывающий (вызывающий волнение, слово на e)",
+    "answers": [
+      "exciting"
+    ],
+    "example_en": "The boat ride was exciting.",
+    "example_ru": "Поездка на лодке была захватывающей.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u06-09",
+    "unit_id": "u06",
+    "en": "take part",
+    "ru": "принимать участие",
+    "prompt_ru": "принимать участие (без слова in)",
+    "answers": [
+      "take part"
+    ],
+    "example_en": "Would you like to take part?",
+    "example_ru": "Хочешь поучаствовать?",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-10",
+    "unit_id": "u06",
+    "en": "book a ticket",
+    "ru": "бронировать билет",
+    "prompt_ru": "бронировать билет (выражение с book)",
+    "answers": [
+      "book a ticket"
+    ],
+    "example_en": "You can book a ticket online.",
+    "example_ru": "Ты можешь забронировать билет онлайн.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u07-01",
+    "unit_id": "u07",
+    "en": "celebrity",
+    "ru": "знаменитость",
+    "prompt_ru": "знаменитость",
+    "answers": [
+      "celebrity"
+    ],
+    "example_en": "A local celebrity opened the festival.",
+    "example_ru": "Местная знаменитость открыла фестиваль.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-02",
+    "unit_id": "u07",
+    "en": "performance",
+    "ru": "выступление артиста",
+    "prompt_ru": "выступление артиста",
+    "answers": [
+      "performance"
+    ],
+    "example_en": "We enjoyed the band's performance.",
+    "example_ru": "Нам понравилось выступление группы.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-03",
+    "unit_id": "u07",
+    "en": "audience",
+    "ru": "зрители или слушатели как группа",
+    "prompt_ru": "зрители или слушатели как группа",
+    "answers": [
+      "audience"
+    ],
+    "example_en": "The audience laughed at the joke.",
+    "example_ru": "Зрители рассмеялись над шуткой.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-04",
+    "unit_id": "u07",
+    "en": "stage",
+    "ru": "сцена для выступлений",
+    "prompt_ru": "сцена для выступлений",
+    "answers": [
+      "stage"
+    ],
+    "example_en": "The singer walked onto the stage.",
+    "example_ru": "Певец вышел на сцену.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-05",
+    "unit_id": "u07",
+    "en": "award",
+    "ru": "награда",
+    "prompt_ru": "награда (официальная премия за достижение)",
+    "answers": [
+      "award"
+    ],
+    "example_en": "She won an award for her first film.",
+    "example_ru": "Она получила награду за свой первый фильм.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-06",
+    "unit_id": "u07",
+    "en": "lead role",
+    "ru": "главная роль",
+    "prompt_ru": "главная роль (выражение со словом lead)",
+    "answers": [
+      "lead role"
+    ],
+    "example_en": "My friend plays the lead role.",
+    "example_ru": "Мой друг играет главную роль.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-07",
+    "unit_id": "u07",
+    "en": "coach",
+    "ru": "спортивный тренер",
+    "prompt_ru": "спортивный тренер",
+    "answers": [
+      "coach"
+    ],
+    "example_en": "Our coach plans each training session.",
+    "example_ru": "Наш тренер планирует каждую тренировку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-08",
+    "unit_id": "u07",
+    "en": "match",
+    "ru": "спортивный матч",
+    "prompt_ru": "спортивный матч",
+    "answers": [
+      "match"
+    ],
+    "example_en": "We watched the match on television.",
+    "example_ru": "Мы смотрели матч по телевизору.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-09",
+    "unit_id": "u07",
+    "en": "concert",
+    "ru": "концерт",
+    "prompt_ru": "концерт",
+    "answers": [
+      "concert"
+    ],
+    "example_en": "The concert ended at nine.",
+    "example_ru": "Концерт закончился в девять.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-10",
+    "unit_id": "u07",
+    "en": "record a song",
+    "ru": "записать песню",
+    "prompt_ru": "записать песню (сделать запись звука)",
+    "answers": [
+      "record a song"
+    ],
+    "example_en": "The band wants to record a song.",
+    "example_ru": "Группа хочет записать песню.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u08-01",
+    "unit_id": "u08",
+    "en": "environment",
+    "ru": "окружающая среда",
+    "prompt_ru": "окружающая среда",
+    "answers": [
+      "environment"
+    ],
+    "example_en": "We can all help protect the environment.",
+    "example_ru": "Мы все можем помочь защитить окружающую среду.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-02",
+    "unit_id": "u08",
+    "en": "pollution",
+    "ru": "загрязнение окружающей среды",
+    "prompt_ru": "загрязнение окружающей среды",
+    "answers": [
+      "pollution"
+    ],
+    "example_en": "Heavy traffic causes air pollution.",
+    "example_ru": "Интенсивное движение загрязняет воздух.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-03",
+    "unit_id": "u08",
+    "en": "recycle",
+    "ru": "перерабатывать отходы",
+    "prompt_ru": "перерабатывать отходы",
+    "answers": [
+      "recycle"
+    ],
+    "example_en": "We recycle paper and glass at school.",
+    "example_ru": "В школе мы сдаём на переработку бумагу и стекло.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u08-04",
+    "unit_id": "u08",
+    "en": "reuse",
+    "ru": "использовать повторно",
+    "prompt_ru": "использовать повторно (одно слово)",
+    "answers": [
+      "reuse"
+    ],
+    "example_en": "You can reuse this bottle.",
+    "example_ru": "Эту бутылку можно использовать снова.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u08-05",
+    "unit_id": "u08",
+    "en": "litter",
+    "ru": "мусор, брошенный на улице",
+    "prompt_ru": "мусор, брошенный на улице",
+    "answers": [
+      "litter"
+    ],
+    "example_en": "We picked up litter in the park.",
+    "example_ru": "Мы собрали мусор в парке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-06",
+    "unit_id": "u08",
+    "en": "habitat",
+    "ru": "естественная среда обитания",
+    "prompt_ru": "естественная среда обитания",
+    "answers": [
+      "habitat"
+    ],
+    "example_en": "The forest is a habitat for many birds.",
+    "example_ru": "Лес — среда обитания многих птиц.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-07",
+    "unit_id": "u08",
+    "en": "endangered",
+    "ru": "находящийся под угрозой исчезновения",
+    "prompt_ru": "находящийся под угрозой исчезновения",
+    "answers": [
+      "endangered"
+    ],
+    "example_en": "The zoo helps to protect endangered animals.",
+    "example_ru": "Зоопарк помогает защищать животных под угрозой исчезновения.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u08-08",
+    "unit_id": "u08",
+    "en": "wildlife",
+    "ru": "дикие животные в данной местности",
+    "prompt_ru": "дикие животные в данной местности (одно слово)",
+    "answers": [
+      "wildlife"
+    ],
+    "example_en": "We watched the local wildlife from the path.",
+    "example_ru": "Мы наблюдали за местными дикими животными с тропинки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-09",
+    "unit_id": "u08",
+    "en": "nature reserve",
+    "ru": "природный заповедник",
+    "prompt_ru": "природный заповедник",
+    "answers": [
+      "nature reserve"
+    ],
+    "example_en": "The lake is inside a nature reserve.",
+    "example_ru": "Озеро находится на территории заповедника.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-10",
+    "unit_id": "u08",
+    "en": "protect",
+    "ru": "защищать",
+    "prompt_ru": "защищать (например, природу, слово на p)",
+    "answers": [
+      "protect"
+    ],
+    "example_en": "These rules protect birds near the lake.",
+    "example_ru": "Эти правила защищают птиц у озера.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u09-01",
+    "unit_id": "u09",
+    "en": "receipt",
+    "ru": "чек, подтверждающий покупку",
+    "prompt_ru": "чек, подтверждающий покупку",
+    "answers": [
+      "receipt"
+    ],
+    "example_en": "Keep the receipt in case the shoes don't fit.",
+    "example_ru": "Сохрани чек на случай, если обувь не подойдёт.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-02",
+    "unit_id": "u09",
+    "en": "discount",
+    "ru": "скидка",
+    "prompt_ru": "скидка",
+    "answers": [
+      "discount"
+    ],
+    "example_en": "Students get a ten per cent discount.",
+    "example_ru": "Студентам дают скидку десять процентов.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-03",
+    "unit_id": "u09",
+    "en": "customer",
+    "ru": "покупатель в магазине",
+    "prompt_ru": "покупатель в магазине (слово на c)",
+    "answers": [
+      "customer"
+    ],
+    "example_en": "A customer asked for a smaller size.",
+    "example_ru": "Покупатель попросил размер поменьше.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-04",
+    "unit_id": "u09",
+    "en": "shop assistant",
+    "ru": "продавец-консультант в магазине",
+    "prompt_ru": "продавец-консультант в магазине (выражение со shop)",
+    "answers": [
+      "shop assistant"
+    ],
+    "example_en": "The shop assistant found my size.",
+    "example_ru": "Продавец нашёл мой размер.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-05",
+    "unit_id": "u09",
+    "en": "try on",
+    "ru": "примерять",
+    "prompt_ru": "примерять (фразовый глагол)",
+    "answers": [
+      "try on"
+    ],
+    "example_en": "Can I try on these jeans?",
+    "example_ru": "Можно примерить эти джинсы?",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u09-06",
+    "unit_id": "u09",
+    "en": "fit",
+    "ru": "подходить по размеру",
+    "prompt_ru": "подходить по размеру",
+    "answers": [
+      "fit"
+    ],
+    "example_en": "These shoes fit me well.",
+    "example_ru": "Эта обувь подходит мне по размеру.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u09-07",
+    "unit_id": "u09",
+    "en": "change",
+    "ru": "сдача с покупки",
+    "prompt_ru": "сдача с покупки",
+    "answers": [
+      "change"
+    ],
+    "example_en": "Here is your change.",
+    "example_ru": "Вот ваша сдача.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-08",
+    "unit_id": "u09",
+    "en": "gift wrap",
+    "ru": "подарочная упаковка",
+    "prompt_ru": "подарочная упаковка (упаковочная бумага, выражение с gift)",
+    "answers": [
+      "gift wrap"
+    ],
+    "example_en": "I bought some gift wrap for the present.",
+    "example_ru": "Я купила подарочную бумагу для подарка.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-09",
+    "unit_id": "u09",
+    "en": "basket",
+    "ru": "корзина",
+    "prompt_ru": "корзина (например, в магазине)",
+    "answers": [
+      "basket"
+    ],
+    "example_en": "Put the apples in your basket.",
+    "example_ru": "Положи яблоки в корзину.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-10",
+    "unit_id": "u09",
+    "en": "greengrocer's",
+    "ru": "овощная лавка",
+    "prompt_ru": "овощная лавка (британское слово)",
+    "answers": [
+      "greengrocer's"
+    ],
+    "example_en": "We bought pears at the greengrocer's.",
+    "example_ru": "Мы купили груши в овощной лавке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-01",
+    "unit_id": "u10",
+    "en": "headache",
+    "ru": "головная боль",
+    "prompt_ru": "головная боль (одно слово)",
+    "answers": [
+      "headache"
+    ],
+    "example_en": "I have a headache after a long day.",
+    "example_ru": "После долгого дня у меня болит голова.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-02",
+    "unit_id": "u10",
+    "en": "sore throat",
+    "ru": "боль в горле",
+    "prompt_ru": "боль в горле (выражение с throat)",
+    "answers": [
+      "sore throat"
+    ],
+    "example_en": "She stayed home with a sore throat.",
+    "example_ru": "Она осталась дома из-за боли в горле.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-03",
+    "unit_id": "u10",
+    "en": "cough",
+    "ru": "кашель",
+    "prompt_ru": "кашель (существительное)",
+    "answers": [
+      "cough"
+    ],
+    "example_en": "He has a bad cough today.",
+    "example_ru": "У него сегодня сильный кашель.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-04",
+    "unit_id": "u10",
+    "en": "appointment",
+    "ru": "запись на приём",
+    "prompt_ru": "запись на приём (существительное на a)",
+    "answers": [
+      "appointment"
+    ],
+    "example_en": "I have an appointment with the doctor at three.",
+    "example_ru": "Я записан на приём к врачу в три.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-05",
+    "unit_id": "u10",
+    "en": "injury",
+    "ru": "травма",
+    "prompt_ru": "травма",
+    "answers": [
+      "injury"
+    ],
+    "example_en": "She is recovering from a knee injury.",
+    "example_ru": "Она восстанавливается после травмы колена.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-06",
+    "unit_id": "u10",
+    "en": "ankle",
+    "ru": "лодыжка",
+    "prompt_ru": "лодыжка",
+    "answers": [
+      "ankle"
+    ],
+    "example_en": "He hurt his ankle during the match.",
+    "example_ru": "Он повредил лодыжку во время матча.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-07",
+    "unit_id": "u10",
+    "en": "bandage",
+    "ru": "бинт",
+    "prompt_ru": "бинт",
+    "answers": [
+      "bandage"
+    ],
+    "example_en": "The nurse put a bandage on my arm.",
+    "example_ru": "Медсестра наложила мне на руку повязку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-08",
+    "unit_id": "u10",
+    "en": "rest",
+    "ru": "отдыхать",
+    "prompt_ru": "отдыхать (глагол на r)",
+    "answers": [
+      "rest"
+    ],
+    "example_en": "You should rest after the race.",
+    "example_ru": "После забега тебе стоит отдохнуть.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u10-09",
+    "unit_id": "u10",
+    "en": "stress",
+    "ru": "стресс",
+    "prompt_ru": "стресс",
+    "answers": [
+      "stress"
+    ],
+    "example_en": "Exercise can help you deal with stress.",
+    "example_ru": "Физические упражнения могут помочь справиться со стрессом.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-10",
+    "unit_id": "u10",
+    "en": "balanced diet",
+    "ru": "сбалансированное питание",
+    "prompt_ru": "сбалансированное питание",
+    "answers": [
+      "balanced diet"
+    ],
+    "example_en": "A balanced diet includes a variety of foods.",
+    "example_ru": "Сбалансированный рацион включает разные продукты.",
+    "part_of_speech": "существительное"
+  }
+]

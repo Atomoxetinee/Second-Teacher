@@ -1,0 +1,138 @@
+{
+  "idle": {
+    "file": "idle.png",
+    "columns": 8,
+    "count": 10,
+    "frame_ms": 80,
+    "repeat": true
+  },
+  "greeting": {
+    "file": "greeting.png",
+    "columns": 8,
+    "count": 9,
+    "frame_ms": 100,
+    "repeat": false
+  },
+  "talking": {
+    "file": "talking.png",
+    "columns": 8,
+    "count": 14,
+    "frame_ms": 120,
+    "repeat": false
+  },
+  "thinking": {
+    "file": "thinking.png",
+    "columns": 8,
+    "count": 13,
+    "frame_ms": 120,
+    "repeat": true
+  },
+  "happy": {
+    "file": "happy.png",
+    "columns": 8,
+    "count": 8,
+    "frame_ms": 110,
+    "repeat": true
+  },
+  "celebration": {
+    "file": "celebration.png",
+    "columns": 8,
+    "count": 16,
+    "frame_ms": 100,
+    "repeat": true
+  },
+  "confused": {
+    "file": "confused.png",
+    "columns": 8,
+    "count": 9,
+    "frame_ms": 100,
+    "repeat": false
+  },
+  "sad": {
+    "file": "sad.png",
+    "columns": 8,
+    "count": 9,
+    "frame_ms": 100,
+    "repeat": true
+  },
+  "crying": {
+    "file": "crying.png",
+    "columns": 8,
+    "count": 10,
+    "frame_ms": 110,
+    "repeat": true
+  },
+  "goodbye": {
+    "file": "goodbye.png",
+    "columns": 8,
+    "count": 11,
+    "frame_ms": 100,
+    "repeat": false
+  },
+  "sleep_enter": {
+    "file": "sleep_enter.png",
+    "columns": 8,
+    "count": 36,
+    "frame_ms": 80,
+    "repeat": false,
+    "width": 144
+  },
+  "sleep_loop": {
+    "file": "sleep_loop.png",
+    "columns": 8,
+    "count": 20,
+    "frame_ms": 80,
+    "repeat": true,
+    "width": 144
+  },
+  "wake": {
+    "file": "wake.png",
+    "columns": 8,
+    "count": 41,
+    "frame_ms": 80,
+    "repeat": false,
+    "width": 144
+  },
+  "read_enter": {
+    "file": "read_enter.png",
+    "columns": 8,
+    "count": 21,
+    "frame_ms": 80,
+    "repeat": false
+  },
+  "read_loop": {
+    "file": "read_loop.png",
+    "columns": 8,
+    "count": 50,
+    "frame_ms": 80,
+    "repeat": true
+  },
+  "read_exit": {
+    "file": "read_exit.png",
+    "columns": 8,
+    "count": 26,
+    "frame_ms": 80,
+    "repeat": false
+  },
+  "calm_turn": {
+    "file": "calm_turn.png",
+    "columns": 8,
+    "count": 36,
+    "frame_ms": 80,
+    "repeat": false
+  },
+  "wrong": {
+    "file": "wrong.png",
+    "columns": 8,
+    "count": 10,
+    "frame_ms": 100,
+    "repeat": false
+  },
+  "skipped": {
+    "file": "skipped.png",
+    "columns": 8,
+    "count": 10,
+    "frame_ms": 100,
+    "repeat": false
+  }
+}

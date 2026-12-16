@@ -1,0 +1,82 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — School days!",
+    "topics": [
+      "школьные принадлежности, предметы и числа до 20"
+    ],
+    "title_ru": "Школьные дни",
+    "title_en": "School days!"
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — Family moments!",
+    "topics": [
+      "члены семьи и рассказ о них"
+    ],
+    "title_ru": "Семейные моменты",
+    "title_en": "Family moments!"
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — All the things I like!",
+    "topics": [
+      "любимые блюда, напитки и заказ еды"
+    ],
+    "title_ru": "Всё, что я люблю",
+    "title_en": "All the things I like!"
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — Come in and play!",
+    "topics": [
+      "любимые игрушки и предметы в комнате"
+    ],
+    "title_ru": "Заходи поиграть",
+    "title_en": "Come in and play!"
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — Furry friends!",
+    "topics": [
+      "питомцы, части тела животных, млекопитающие и рептилии"
+    ],
+    "title_ru": "Пушистые друзья",
+    "title_en": "Furry friends!"
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Home, sweet home!",
+    "topics": [
+      "комнаты и предметы в доме"
+    ],
+    "title_ru": "Мой дом",
+    "title_en": "Home, sweet home!"
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — A Day off!",
+    "topics": [
+      "хобби, игры и свободное время"
+    ],
+    "title_ru": "Выходной",
+    "title_en": "A Day off!"
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — Day by day!",
+    "topics": [
+      "повседневные дела, дни недели и время"
+    ],
+    "title_ru": "День за днём",
+    "title_en": "Day by day!"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — Lifestyles",
+    "title_ru": "Образ жизни",
+    "title_en": "Lifestyles",
+    "topics": [
+      "Образ жизни"
+    ]
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — Tale time",
+    "title_ru": "Книги и истории",
+    "title_en": "Tale time",
+    "topics": [
+      "Книги и истории"
+    ]
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — Profiles",
+    "title_ru": "Люди",
+    "title_en": "Profiles",
+    "topics": [
+      "Люди"
+    ]
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — In the news",
+    "title_ru": "Новости",
+    "title_en": "In the news",
+    "topics": [
+      "Новости"
+    ]
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — What the future holds",
+    "title_ru": "Будущее",
+    "title_en": "What the future holds",
+    "topics": [
+      "Будущее"
+    ]
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Having fun",
+    "title_ru": "Отдых и развлечения",
+    "title_en": "Having fun",
+    "topics": [
+      "Отдых и развлечения"
+    ]
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — In the spotlight",
+    "title_ru": "В центре внимания",
+    "title_en": "In the spotlight",
+    "topics": [
+      "В центре внимания"
+    ]
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — Green issues",
+    "title_ru": "Экология",
+    "title_en": "Green issues",
+    "topics": [
+      "Экология"
+    ]
+  },
+  {
+    "id": "u09",
+    "number": 9,
+    "title": "Module 9 — Shopping time",
+    "title_ru": "Покупки",
+    "title_en": "Shopping time",
+    "topics": [
+      "Покупки"
+    ]
+  },
+  {
+    "id": "u10",
+    "number": 10,
+    "title": "Module 10 — Healthy body, healthy mind",
+    "title_ru": "Здоровье",
+    "title_en": "Healthy body, healthy mind",
+    "topics": [
+      "Здоровье"
+    ]
+  }
+]

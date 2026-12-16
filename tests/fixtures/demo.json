@@ -1,0 +1,23 @@
+{
+  "title": "Английский язык, 6 класс · демонстрационный словарь",
+  "source": "Авторская подборка для проверки интерфейса. Не из школьного учебника.",
+  "modules": [
+    {
+      "id": "transport", "title": "Городской транспорт",
+      "cards": [
+        {"en": "bus stop", "ru": "автобусная остановка", "example": "Wait for me at the bus stop."},
+        {"en": "tram", "ru": "трамвай", "example": "We take the tram to school."},
+        {"en": "underground", "ru": "метро", "example": "The underground is faster today.", "alternatives": ["subway", "metro"]},
+        {"en": "platform", "ru": "платформа на вокзале", "example": "The train leaves from platform two."}
+      ]
+    },
+    {
+      "id": "school", "title": "Школьные принадлежности",
+      "cards": [
+        {"en": "ruler", "ru": "линейка", "example": "Use a ruler to draw a straight line."},
+        {"en": "pencil case", "ru": "пенал", "example": "My pencil case is in my bag."},
+        {"en": "eraser", "ru": "ластик", "example": "Can I borrow your eraser?", "alternatives": ["rubber"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — Celebrations",
+    "topics": [
+      "фестивали",
+      "традиции",
+      "суеверия"
+    ],
+    "title_ru": "Праздники",
+    "title_en": "Celebrations"
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — Life & Living",
+    "topics": [
+      "типы жилья",
+      "домашние обязанности",
+      "соседи"
+    ],
+    "title_ru": "Дом и быт",
+    "title_en": "Life & Living"
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — See it to believe it",
+    "topics": [
+      "легендарные существа",
+      "сны",
+      "восприятие"
+    ],
+    "title_ru": "Загадочное и необъяснимое",
+    "title_en": "See it to believe it"
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — Technology",
+    "topics": [
+      "компьютеры",
+      "устройства",
+      "применение техники"
+    ],
+    "title_ru": "Технологии",
+    "title_en": "Technology"
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — Art & Literature",
+    "topics": [
+      "книги",
+      "живопись",
+      "другие виды искусства"
+    ],
+    "title_ru": "Искусство и литература",
+    "title_en": "Art & Literature"
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Town & Community",
+    "topics": [
+      "городская жизнь",
+      "городские службы",
+      "участие в делах района"
+    ],
+    "title_ru": "Город и местное сообщество",
+    "title_en": "Town & Community"
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — Staying safe",
+    "topics": [
+      "опасные ситуации",
+      "меры предосторожности",
+      "экстренная помощь"
+    ],
+    "title_ru": "Безопасность",
+    "title_en": "Staying safe"
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — Challenges",
+    "topics": [
+      "риск",
+      "выживание",
+      "преодоление трудностей"
+    ],
+    "title_ru": "Испытания",
+    "title_en": "Challenges"
+  }
+]

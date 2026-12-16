@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "u01-01",
+    "unit_id": "u01",
+    "en": "subject",
+    "ru": "учебный предмет",
+    "prompt_ru": "учебный предмет",
+    "answers": [
+      "subject"
+    ],
+    "example_en": "English is my favourite subject.",
+    "example_ru": "Английский — мой любимый предмет.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-02",
+    "unit_id": "u01",
+    "en": "timetable",
+    "ru": "расписание уроков",
+    "prompt_ru": "расписание уроков",
+    "answers": [
+      "timetable"
+    ],
+    "example_en": "Look at your school timetable.",
+    "example_ru": "Посмотри на своё расписание уроков.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-03",
+    "unit_id": "u01",
+    "en": "lesson",
+    "ru": "урок",
+    "prompt_ru": "урок (занятие в школе)",
+    "answers": [
+      "lesson"
+    ],
+    "example_en": "The lesson starts at nine.",
+    "example_ru": "Урок начинается в девять.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-04",
+    "unit_id": "u01",
+    "en": "classroom",
+    "ru": "классная комната",
+    "prompt_ru": "классная комната",
+    "answers": [
+      "classroom"
+    ],
+    "example_en": "Our classroom has two windows.",
+    "example_ru": "В нашем классе два окна.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-05",
+    "unit_id": "u01",
+    "en": "teacher",
+    "ru": "учитель",
+    "prompt_ru": "учитель",
+    "answers": [
+      "teacher"
+    ],
+    "example_en": "The teacher writes on the board.",
+    "example_ru": "Учитель пишет на доске.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-06",
+    "unit_id": "u01",
+    "en": "break",
+    "ru": "перемена между уроками",
+    "prompt_ru": "перемена между уроками",
+    "answers": [
+      "break"
+    ],
+    "example_en": "We play outside during the break.",
+    "example_ru": "На перемене мы играем на улице.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-07",
+    "unit_id": "u01",
+    "en": "board",
+    "ru": "школьная доска",
+    "prompt_ru": "школьная доска",
+    "answers": [
+      "board"
+    ],
+    "example_en": "Write the date on the board.",
+    "example_ru": "Напиши дату на доске.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-08",
+    "unit_id": "u01",
+    "en": "notebook",
+    "ru": "тетрадь",
+    "prompt_ru": "тетрадь",
+    "answers": [
+      "notebook"
+    ],
+    "example_en": "My notebook is in my bag.",
+    "example_ru": "Моя тетрадь в сумке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-09",
+    "unit_id": "u01",
+    "en": "pencil case",
+    "ru": "пенал",
+    "prompt_ru": "пенал",
+    "answers": [
+      "pencil case"
+    ],
+    "example_en": "I have a blue pencil case.",
+    "example_ru": "У меня синий пенал.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-10",
+    "unit_id": "u01",
+    "en": "homework",
+    "ru": "домашнее задание",
+    "prompt_ru": "домашнее задание",
+    "answers": [
+      "homework"
+    ],
+    "example_en": "We do our homework after lunch.",
+    "example_ru": "Мы делаем домашнее задание после обеда.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-01",
+    "unit_id": "u02",
+    "en": "country",
+    "ru": "страна",
+    "prompt_ru": "страна",
+    "answers": [
+      "country"
+    ],
+    "example_en": "Which country are you from?",
+    "example_ru": "Из какой ты страны?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-02",
+    "unit_id": "u02",
+    "en": "town",
+    "ru": "небольшой город",
+    "prompt_ru": "небольшой город",
+    "answers": [
+      "town"
+    ],
+    "example_en": "I live in a small town.",
+    "example_ru": "Я живу в небольшом городе.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-03",
+    "unit_id": "u02",
+    "en": "flag",
+    "ru": "флаг",
+    "prompt_ru": "флаг",
+    "answers": [
+      "flag"
+    ],
+    "example_en": "This flag is green and white.",
+    "example_ru": "Этот флаг зелёно-белый.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-04",
+    "unit_id": "u02",
+    "en": "language",
+    "ru": "язык",
+    "prompt_ru": "язык (речь народа)",
+    "answers": [
+      "language"
+    ],
+    "example_en": "Which language do you speak at home?",
+    "example_ru": "На каком языке ты говоришь дома?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-05",
+    "unit_id": "u02",
+    "en": "collection",
+    "ru": "коллекция",
+    "prompt_ru": "коллекция",
+    "answers": [
+      "collection"
+    ],
+    "example_en": "My collection is on the shelf.",
+    "example_ru": "Моя коллекция стоит на полке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-06",
+    "unit_id": "u02",
+    "en": "stamp",
+    "ru": "почтовая марка",
+    "prompt_ru": "почтовая марка",
+    "answers": [
+      "stamp"
+    ],
+    "example_en": "I have a stamp from Spain.",
+    "example_ru": "У меня есть марка из Испании.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-07",
+    "unit_id": "u02",
+    "en": "key",
+    "ru": "ключ",
+    "prompt_ru": "ключ",
+    "answers": [
+      "key"
+    ],
+    "example_en": "My key is in my pocket.",
+    "example_ru": "Мой ключ лежит в кармане.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-08",
+    "unit_id": "u02",
+    "en": "watch",
+    "ru": "наручные часы",
+    "prompt_ru": "наручные часы",
+    "answers": [
+      "watch"
+    ],
+    "example_en": "This watch was a birthday present.",
+    "example_ru": "Эти часы мне подарили на день рождения.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-09",
+    "unit_id": "u02",
+    "en": "camera",
+    "ru": "фотоаппарат",
+    "prompt_ru": "фотоаппарат",
+    "answers": [
+      "camera"
+    ],
+    "example_en": "I take photos with my camera.",
+    "example_ru": "Я фотографирую своим фотоаппаратом.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-10",
+    "unit_id": "u02",
+    "en": "favourite",
+    "ru": "любимый, предпочитаемый",
+    "prompt_ru": "любимый, предпочитаемый",
+    "answers": [
+      "favourite"
+    ],
+    "example_en": "Blue is my favourite colour.",
+    "example_ru": "Синий — мой любимый цвет.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u03-01",
+    "unit_id": "u03",
+    "en": "flat",
+    "ru": "квартира",
+    "prompt_ru": "квартира (британское слово)",
+    "answers": [
+      "flat"
+    ],
+    "example_en": "They live in a small flat.",
+    "example_ru": "Они живут в маленькой квартире.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-02",
+    "unit_id": "u03",
+    "en": "kitchen",
+    "ru": "кухня",
+    "prompt_ru": "кухня",
+    "answers": [
+      "kitchen"
+    ],
+    "example_en": "Dad is in the kitchen.",
+    "example_ru": "Папа на кухне.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-03",
+    "unit_id": "u03",
+    "en": "bedroom",
+    "ru": "спальня",
+    "prompt_ru": "спальня",
+    "answers": [
+      "bedroom"
+    ],
+    "example_en": "My bedroom is next to the bathroom.",
+    "example_ru": "Моя спальня рядом с ванной.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-04",
+    "unit_id": "u03",
+    "en": "living room",
+    "ru": "гостиная",
+    "prompt_ru": "гостиная",
+    "answers": [
+      "living room"
+    ],
+    "example_en": "We watch TV in the living room.",
+    "example_ru": "Мы смотрим телевизор в гостиной.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-05",
+    "unit_id": "u03",
+    "en": "bathroom",
+    "ru": "ванная комната",
+    "prompt_ru": "ванная комната",
+    "answers": [
+      "bathroom"
+    ],
+    "example_en": "There is a mirror in the bathroom.",
+    "example_ru": "В ванной есть зеркало.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-06",
+    "unit_id": "u03",
+    "en": "sofa",
+    "ru": "диван",
+    "prompt_ru": "диван (слово на s)",
+    "answers": [
+      "sofa"
+    ],
+    "example_en": "The cat is on the sofa.",
+    "example_ru": "Кошка на диване.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-07",
+    "unit_id": "u03",
+    "en": "cupboard",
+    "ru": "кухонный шкаф",
+    "prompt_ru": "кухонный шкаф",
+    "answers": [
+      "cupboard"
+    ],
+    "example_en": "The plates are in the cupboard.",
+    "example_ru": "Тарелки в кухонном шкафу.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-08",
+    "unit_id": "u03",
+    "en": "shelf",
+    "ru": "полка",
+    "prompt_ru": "полка",
+    "answers": [
+      "shelf"
+    ],
+    "example_en": "Put your books on the shelf.",
+    "example_ru": "Положи книги на полку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-09",
+    "unit_id": "u03",
+    "en": "lamp",
+    "ru": "лампа",
+    "prompt_ru": "лампа",
+    "answers": [
+      "lamp"
+    ],
+    "example_en": "The lamp is next to the bed.",
+    "example_ru": "Лампа стоит рядом с кроватью.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-10",
+    "unit_id": "u03",
+    "en": "mirror",
+    "ru": "зеркало",
+    "prompt_ru": "зеркало",
+    "answers": [
+      "mirror"
+    ],
+    "example_en": "There is a mirror by the door.",
+    "example_ru": "У двери есть зеркало.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-01",
+    "unit_id": "u04",
+    "en": "parents",
+    "ru": "родители",
+    "prompt_ru": "родители",
+    "answers": [
+      "parents"
+    ],
+    "example_en": "My parents work in the same school.",
+    "example_ru": "Мои родители работают в одной школе.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-02",
+    "unit_id": "u04",
+    "en": "daughter",
+    "ru": "дочь",
+    "prompt_ru": "дочь",
+    "answers": [
+      "daughter"
+    ],
+    "example_en": "Her daughter is twelve.",
+    "example_ru": "Её дочери двенадцать лет.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-03",
+    "unit_id": "u04",
+    "en": "son",
+    "ru": "сын",
+    "prompt_ru": "сын",
+    "answers": [
+      "son"
+    ],
+    "example_en": "Their son likes football.",
+    "example_ru": "Их сын любит футбол.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-04",
+    "unit_id": "u04",
+    "en": "aunt",
+    "ru": "тётя",
+    "prompt_ru": "тётя",
+    "answers": [
+      "aunt"
+    ],
+    "example_en": "My aunt lives near us.",
+    "example_ru": "Моя тётя живёт рядом с нами.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-05",
+    "unit_id": "u04",
+    "en": "uncle",
+    "ru": "дядя",
+    "prompt_ru": "дядя",
+    "answers": [
+      "uncle"
+    ],
+    "example_en": "My uncle can play the guitar.",
+    "example_ru": "Мой дядя умеет играть на гитаре.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-06",
+    "unit_id": "u04",
+    "en": "cousin",
+    "ru": "двоюродный брат или сестра",
+    "prompt_ru": "двоюродный брат или сестра (одно слово)",
+    "answers": [
+      "cousin"
+    ],
+    "example_en": "My cousin Tom can swim.",
+    "example_ru": "Мой двоюродный брат Том умеет плавать.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-07",
+    "unit_id": "u04",
+    "en": "grandparents",
+    "ru": "бабушка и дедушка",
+    "prompt_ru": "бабушка и дедушка (одним словом)",
+    "answers": [
+      "grandparents"
+    ],
+    "example_en": "We visit our grandparents on Sundays.",
+    "example_ru": "По воскресеньям мы навещаем бабушку и дедушку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-08",
+    "unit_id": "u04",
+    "en": "curly hair",
+    "ru": "кудрявые волосы",
+    "prompt_ru": "кудрявые волосы",
+    "answers": [
+      "curly hair"
+    ],
+    "example_en": "My sister has curly hair.",
+    "example_ru": "У моей сестры кудрявые волосы.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-09",
+    "unit_id": "u04",
+    "en": "tall",
+    "ru": "высокий",
+    "prompt_ru": "высокий (о человеке)",
+    "answers": [
+      "tall"
+    ],
+    "example_en": "My brother is tall.",
+    "example_ru": "Мой брат высокий.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u04-10",
+    "unit_id": "u04",
+    "en": "kind",
+    "ru": "добрый",
+    "prompt_ru": "добрый (о человеке)",
+    "answers": [
+      "kind"
+    ],
+    "example_en": "My grandmother is very kind.",
+    "example_ru": "Моя бабушка очень добрая.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u05-01",
+    "unit_id": "u05",
+    "en": "elephant",
+    "ru": "слон",
+    "prompt_ru": "слон",
+    "answers": [
+      "elephant"
+    ],
+    "example_en": "An elephant has big ears.",
+    "example_ru": "У слона большие уши.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-02",
+    "unit_id": "u05",
+    "en": "giraffe",
+    "ru": "жираф",
+    "prompt_ru": "жираф",
+    "answers": [
+      "giraffe"
+    ],
+    "example_en": "A giraffe has a long neck.",
+    "example_ru": "У жирафа длинная шея.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-03",
+    "unit_id": "u05",
+    "en": "monkey",
+    "ru": "обезьяна",
+    "prompt_ru": "обезьяна",
+    "answers": [
+      "monkey"
+    ],
+    "example_en": "The monkey climbs the tree.",
+    "example_ru": "Обезьяна взбирается на дерево.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-04",
+    "unit_id": "u05",
+    "en": "tiger",
+    "ru": "тигр",
+    "prompt_ru": "тигр",
+    "answers": [
+      "tiger"
+    ],
+    "example_en": "The tiger is asleep.",
+    "example_ru": "Тигр спит.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-05",
+    "unit_id": "u05",
+    "en": "bear",
+    "ru": "медведь",
+    "prompt_ru": "медведь",
+    "answers": [
+      "bear"
+    ],
+    "example_en": "We saw a bear at the zoo.",
+    "example_ru": "Мы видели медведя в зоопарке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-06",
+    "unit_id": "u05",
+    "en": "snake",
+    "ru": "змея",
+    "prompt_ru": "змея",
+    "answers": [
+      "snake"
+    ],
+    "example_en": "The snake is under a rock.",
+    "example_ru": "Змея под камнем.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-07",
+    "unit_id": "u05",
+    "en": "rabbit",
+    "ru": "кролик",
+    "prompt_ru": "кролик",
+    "answers": [
+      "rabbit"
+    ],
+    "example_en": "Our rabbit eats carrots.",
+    "example_ru": "Наш кролик ест морковь.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-08",
+    "unit_id": "u05",
+    "en": "pet",
+    "ru": "домашний питомец",
+    "prompt_ru": "домашний питомец",
+    "answers": [
+      "pet"
+    ],
+    "example_en": "Have you got a pet?",
+    "example_ru": "У тебя есть домашний питомец?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-09",
+    "unit_id": "u05",
+    "en": "tail",
+    "ru": "хвост",
+    "prompt_ru": "хвост",
+    "answers": [
+      "tail"
+    ],
+    "example_en": "The dog has a short tail.",
+    "example_ru": "У собаки короткий хвост.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-10",
+    "unit_id": "u05",
+    "en": "wild",
+    "ru": "дикий",
+    "prompt_ru": "дикий (о животном)",
+    "answers": [
+      "wild"
+    ],
+    "example_en": "A wolf is a wild animal.",
+    "example_ru": "Волк — дикое животное.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u06-01",
+    "unit_id": "u06",
+    "en": "wake up",
+    "ru": "просыпаться",
+    "prompt_ru": "просыпаться",
+    "answers": [
+      "wake up"
+    ],
+    "example_en": "I wake up at seven.",
+    "example_ru": "Я просыпаюсь в семь.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-02",
+    "unit_id": "u06",
+    "en": "get dressed",
+    "ru": "одеваться",
+    "prompt_ru": "одеваться (выражение из двух слов)",
+    "answers": [
+      "get dressed"
+    ],
+    "example_en": "I get dressed before breakfast.",
+    "example_ru": "Я одеваюсь до завтрака.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-03",
+    "unit_id": "u06",
+    "en": "have breakfast",
+    "ru": "завтракать",
+    "prompt_ru": "завтракать (выражение с have)",
+    "answers": [
+      "have breakfast"
+    ],
+    "example_en": "We have breakfast in the kitchen.",
+    "example_ru": "Мы завтракаем на кухне.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-04",
+    "unit_id": "u06",
+    "en": "go to school",
+    "ru": "идти в школу",
+    "prompt_ru": "идти в школу (выражение с go)",
+    "answers": [
+      "go to school"
+    ],
+    "example_en": "I go to school with my sister.",
+    "example_ru": "Я хожу в школу с сестрой.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-05",
+    "unit_id": "u06",
+    "en": "after school",
+    "ru": "после уроков",
+    "prompt_ru": "после уроков (выражение со school)",
+    "answers": [
+      "after school"
+    ],
+    "example_en": "We play football after school.",
+    "example_ru": "После уроков мы играем в футбол.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-06",
+    "unit_id": "u06",
+    "en": "get home",
+    "ru": "добираться домой",
+    "prompt_ru": "добираться домой (выражение с get)",
+    "answers": [
+      "get home"
+    ],
+    "example_en": "I get home at four.",
+    "example_ru": "Я прихожу домой в четыре.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-07",
+    "unit_id": "u06",
+    "en": "go to bed",
+    "ru": "ложиться спать",
+    "prompt_ru": "ложиться спать (выражение с go)",
+    "answers": [
+      "go to bed"
+    ],
+    "example_en": "I go to bed at ten.",
+    "example_ru": "Я ложусь спать в десять.",
+    "part_of_speech": "выражение"
+  },
+  {
+    "id": "u06-08",
+    "unit_id": "u06",
+    "en": "morning",
+    "ru": "утро",
+    "prompt_ru": "утро",
+    "answers": [
+      "morning"
+    ],
+    "example_en": "The shop opens in the morning.",
+    "example_ru": "Магазин открывается утром.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-09",
+    "unit_id": "u06",
+    "en": "afternoon",
+    "ru": "время после полудня до вечера",
+    "prompt_ru": "время после полудня до вечера (одно слово)",
+    "answers": [
+      "afternoon"
+    ],
+    "example_en": "We have a music lesson in the afternoon.",
+    "example_ru": "После обеда у нас урок музыки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-10",
+    "unit_id": "u06",
+    "en": "weekend",
+    "ru": "выходные",
+    "prompt_ru": "выходные (суббота и воскресенье)",
+    "answers": [
+      "weekend"
+    ],
+    "example_en": "See you at the weekend.",
+    "example_ru": "Увидимся на выходных.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-01",
+    "unit_id": "u07",
+    "en": "spring",
+    "ru": "весна",
+    "prompt_ru": "весна",
+    "answers": [
+      "spring"
+    ],
+    "example_en": "The trees are green in spring.",
+    "example_ru": "Весной деревья зелёные.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-02",
+    "unit_id": "u07",
+    "en": "summer",
+    "ru": "лето",
+    "prompt_ru": "лето",
+    "answers": [
+      "summer"
+    ],
+    "example_en": "We swim in summer.",
+    "example_ru": "Летом мы плаваем.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-03",
+    "unit_id": "u07",
+    "en": "autumn",
+    "ru": "осень",
+    "prompt_ru": "осень (британское слово)",
+    "answers": [
+      "autumn"
+    ],
+    "example_en": "School starts in autumn.",
+    "example_ru": "Учёба начинается осенью.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-04",
+    "unit_id": "u07",
+    "en": "winter",
+    "ru": "зима",
+    "prompt_ru": "зима",
+    "answers": [
+      "winter"
+    ],
+    "example_en": "It often snows here in winter.",
+    "example_ru": "Зимой здесь часто идёт снег.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-05",
+    "unit_id": "u07",
+    "en": "cloudy",
+    "ru": "облачно",
+    "prompt_ru": "облачно",
+    "answers": [
+      "cloudy"
+    ],
+    "example_en": "It is cloudy today.",
+    "example_ru": "Сегодня облачно.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u07-06",
+    "unit_id": "u07",
+    "en": "sunny",
+    "ru": "солнечно",
+    "prompt_ru": "солнечно",
+    "answers": [
+      "sunny"
+    ],
+    "example_en": "It is sunny in the garden.",
+    "example_ru": "В саду солнечно.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u07-07",
+    "unit_id": "u07",
+    "en": "windy",
+    "ru": "ветрено",
+    "prompt_ru": "ветрено",
+    "answers": [
+      "windy"
+    ],
+    "example_en": "It is too windy for a picnic.",
+    "example_ru": "Для пикника слишком ветрено.",
+    "part_of_speech": "прилагательное"
+  },
+  {
+    "id": "u07-08",
+    "unit_id": "u07",
+    "en": "coat",
+    "ru": "пальто",
+    "prompt_ru": "пальто",
+    "answers": [
+      "coat"
+    ],
+    "example_en": "Take your coat with you.",
+    "example_ru": "Возьми с собой пальто.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-09",
+    "unit_id": "u07",
+    "en": "scarf",
+    "ru": "шарф",
+    "prompt_ru": "шарф",
+    "answers": [
+      "scarf"
+    ],
+    "example_en": "She wears a red scarf.",
+    "example_ru": "Она носит красный шарф.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-10",
+    "unit_id": "u07",
+    "en": "gloves",
+    "ru": "перчатки",
+    "prompt_ru": "перчатки (не варежки)",
+    "answers": [
+      "gloves"
+    ],
+    "example_en": "I can't find my gloves.",
+    "example_ru": "Я не могу найти свои перчатки.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-01",
+    "unit_id": "u08",
+    "en": "birthday",
+    "ru": "день рождения",
+    "prompt_ru": "день рождения",
+    "answers": [
+      "birthday"
+    ],
+    "example_en": "When is your birthday?",
+    "example_ru": "Когда у тебя день рождения?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-02",
+    "unit_id": "u08",
+    "en": "celebrate",
+    "ru": "праздновать",
+    "prompt_ru": "праздновать",
+    "answers": [
+      "celebrate"
+    ],
+    "example_en": "We celebrate with friends.",
+    "example_ru": "Мы празднуем вместе с друзьями.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u08-03",
+    "unit_id": "u08",
+    "en": "present",
+    "ru": "подарок",
+    "prompt_ru": "подарок (слово на p)",
+    "answers": [
+      "present"
+    ],
+    "example_en": "This present is for you.",
+    "example_ru": "Этот подарок для тебя.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-04",
+    "unit_id": "u08",
+    "en": "party",
+    "ru": "вечеринка",
+    "prompt_ru": "вечеринка",
+    "answers": [
+      "party"
+    ],
+    "example_en": "The party starts at six.",
+    "example_ru": "Вечеринка начинается в шесть.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-05",
+    "unit_id": "u08",
+    "en": "cake",
+    "ru": "торт",
+    "prompt_ru": "торт",
+    "answers": [
+      "cake"
+    ],
+    "example_en": "There are ten candles on the cake.",
+    "example_ru": "На торте десять свечей.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-06",
+    "unit_id": "u08",
+    "en": "candle",
+    "ru": "свеча",
+    "prompt_ru": "свеча",
+    "answers": [
+      "candle"
+    ],
+    "example_en": "Put another candle on the cake.",
+    "example_ru": "Поставь на торт ещё одну свечу.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-07",
+    "unit_id": "u08",
+    "en": "balloon",
+    "ru": "воздушный шарик",
+    "prompt_ru": "воздушный шарик",
+    "answers": [
+      "balloon"
+    ],
+    "example_en": "The blue balloon is by the window.",
+    "example_ru": "Синий шарик у окна.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-08",
+    "unit_id": "u08",
+    "en": "invite",
+    "ru": "приглашать",
+    "prompt_ru": "приглашать",
+    "answers": [
+      "invite"
+    ],
+    "example_en": "Let's invite Anna to the party.",
+    "example_ru": "Давай пригласим Анну на вечеринку.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u08-09",
+    "unit_id": "u08",
+    "en": "guest",
+    "ru": "гость",
+    "prompt_ru": "гость",
+    "answers": [
+      "guest"
+    ],
+    "example_en": "Our first guest is here.",
+    "example_ru": "Наш первый гость уже здесь.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-10",
+    "unit_id": "u08",
+    "en": "decorate",
+    "ru": "украшать",
+    "prompt_ru": "украшать",
+    "answers": [
+      "decorate"
+    ],
+    "example_en": "We decorate the room for the party.",
+    "example_ru": "Мы украшаем комнату к вечеринке.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u09-01",
+    "unit_id": "u09",
+    "en": "shopping centre",
+    "ru": "торговый центр",
+    "prompt_ru": "торговый центр",
+    "answers": [
+      "shopping centre"
+    ],
+    "example_en": "Let's meet at the shopping centre.",
+    "example_ru": "Давай встретимся в торговом центре.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-02",
+    "unit_id": "u09",
+    "en": "cinema",
+    "ru": "кинотеатр",
+    "prompt_ru": "кинотеатр (британское слово)",
+    "answers": [
+      "cinema"
+    ],
+    "example_en": "The cinema is next to the station.",
+    "example_ru": "Кинотеатр рядом с вокзалом.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-03",
+    "unit_id": "u09",
+    "en": "supermarket",
+    "ru": "супермаркет",
+    "prompt_ru": "супермаркет",
+    "answers": [
+      "supermarket"
+    ],
+    "example_en": "We buy bread at the supermarket.",
+    "example_ru": "Мы покупаем хлеб в супермаркете.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-04",
+    "unit_id": "u09",
+    "en": "bookshop",
+    "ru": "книжный магазин",
+    "prompt_ru": "книжный магазин (британское слово)",
+    "answers": [
+      "bookshop"
+    ],
+    "example_en": "The bookshop is open today.",
+    "example_ru": "Книжный магазин сегодня открыт.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-05",
+    "unit_id": "u09",
+    "en": "museum",
+    "ru": "музей",
+    "prompt_ru": "музей",
+    "answers": [
+      "museum"
+    ],
+    "example_en": "The museum closes at five.",
+    "example_ru": "Музей закрывается в пять.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-06",
+    "unit_id": "u09",
+    "en": "library",
+    "ru": "библиотека",
+    "prompt_ru": "библиотека",
+    "answers": [
+      "library"
+    ],
+    "example_en": "I often study in the library.",
+    "example_ru": "Я часто занимаюсь в библиотеке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-07",
+    "unit_id": "u09",
+    "en": "price",
+    "ru": "цена",
+    "prompt_ru": "цена",
+    "answers": [
+      "price"
+    ],
+    "example_en": "Look at the price first.",
+    "example_ru": "Сначала посмотри на цену.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-08",
+    "unit_id": "u09",
+    "en": "cash",
+    "ru": "наличные деньги",
+    "prompt_ru": "наличные деньги",
+    "answers": [
+      "cash"
+    ],
+    "example_en": "Can I pay in cash?",
+    "example_ru": "Можно заплатить наличными?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-09",
+    "unit_id": "u09",
+    "en": "ticket",
+    "ru": "билет",
+    "prompt_ru": "билет",
+    "answers": [
+      "ticket"
+    ],
+    "example_en": "I need a ticket for the film.",
+    "example_ru": "Мне нужен билет на фильм.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u09-10",
+    "unit_id": "u09",
+    "en": "buy",
+    "ru": "покупать",
+    "prompt_ru": "покупать",
+    "answers": [
+      "buy"
+    ],
+    "example_en": "I want to buy a comic.",
+    "example_ru": "Я хочу купить комикс.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u10-01",
+    "unit_id": "u10",
+    "en": "beach",
+    "ru": "пляж",
+    "prompt_ru": "пляж",
+    "answers": [
+      "beach"
+    ],
+    "example_en": "We play volleyball on the beach.",
+    "example_ru": "Мы играем в волейбол на пляже.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-02",
+    "unit_id": "u10",
+    "en": "hotel",
+    "ru": "гостиница",
+    "prompt_ru": "гостиница",
+    "answers": [
+      "hotel"
+    ],
+    "example_en": "Our hotel is near the beach.",
+    "example_ru": "Наша гостиница рядом с пляжем.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-03",
+    "unit_id": "u10",
+    "en": "suitcase",
+    "ru": "чемодан",
+    "prompt_ru": "чемодан",
+    "answers": [
+      "suitcase"
+    ],
+    "example_en": "My suitcase is under the bed.",
+    "example_ru": "Мой чемодан под кроватью.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-04",
+    "unit_id": "u10",
+    "en": "passport",
+    "ru": "паспорт",
+    "prompt_ru": "паспорт",
+    "answers": [
+      "passport"
+    ],
+    "example_en": "Keep your passport in your bag.",
+    "example_ru": "Держи паспорт в сумке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-05",
+    "unit_id": "u10",
+    "en": "airport",
+    "ru": "аэропорт",
+    "prompt_ru": "аэропорт",
+    "answers": [
+      "airport"
+    ],
+    "example_en": "We arrive at the airport at noon.",
+    "example_ru": "Мы приезжаем в аэропорт в полдень.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-06",
+    "unit_id": "u10",
+    "en": "map",
+    "ru": "карта местности",
+    "prompt_ru": "карта местности",
+    "answers": [
+      "map"
+    ],
+    "example_en": "Find the hotel on the map.",
+    "example_ru": "Найди гостиницу на карте.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-07",
+    "unit_id": "u10",
+    "en": "trip",
+    "ru": "поездка",
+    "prompt_ru": "поездка (одно слово на t)",
+    "answers": [
+      "trip"
+    ],
+    "example_en": "We enjoyed our trip to London.",
+    "example_ru": "Нам понравилась поездка в Лондон.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-08",
+    "unit_id": "u10",
+    "en": "camping",
+    "ru": "отдых с палаткой",
+    "prompt_ru": "отдых с палаткой",
+    "answers": [
+      "camping"
+    ],
+    "example_en": "We go camping in July.",
+    "example_ru": "В июле мы отдыхаем с палаткой.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u10-09",
+    "unit_id": "u10",
+    "en": "swim",
+    "ru": "плавать",
+    "prompt_ru": "плавать",
+    "answers": [
+      "swim"
+    ],
+    "example_en": "We can swim in the sea.",
+    "example_ru": "Мы можем плавать в море.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u10-10",
+    "unit_id": "u10",
+    "en": "take photos",
+    "ru": "фотографировать",
+    "prompt_ru": "фотографировать (выражение с take)",
+    "answers": [
+      "take photos"
+    ],
+    "example_en": "I like to take photos on holiday.",
+    "example_ru": "Я люблю фотографировать на каникулах.",
+    "part_of_speech": "выражение"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — My Home!",
+    "topics": [
+      "комнаты и мебель"
+    ],
+    "title_ru": "Мой дом",
+    "title_en": "My Home!"
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — My Birthday!",
+    "topics": [
+      "возраст, угощения и любимая еда"
+    ],
+    "title_ru": "Мой день рождения",
+    "title_en": "My Birthday!"
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — My Animals!",
+    "topics": [
+      "названия и действия животных"
+    ],
+    "title_ru": "Мои животные",
+    "title_en": "My Animals!"
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — My Toys!",
+    "topics": [
+      "названия, внешний вид и местоположение игрушек"
+    ],
+    "title_ru": "Мои игрушки",
+    "title_en": "My Toys!"
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — My Holidays!",
+    "topics": [
+      "погода, времена года и одежда"
+    ],
+    "title_ru": "Мои каникулы",
+    "title_en": "My Holidays!"
+  }
+]

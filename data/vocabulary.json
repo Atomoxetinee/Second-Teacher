@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "u01-30",
+    "unit_id": "u01",
+    "en": "mother",
+    "ru": "мать",
+    "prompt_ru": "мать (нейтральное слово на m)",
+    "answers": [
+      "mother"
+    ],
+    "example_en": "My mother works at a school.",
+    "example_ru": "Моя мама работает в школе.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-31",
+    "unit_id": "u01",
+    "en": "father",
+    "ru": "отец",
+    "prompt_ru": "отец (нейтральное слово на f)",
+    "answers": [
+      "father"
+    ],
+    "example_en": "My father is very tall.",
+    "example_ru": "Мой папа очень высокий.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-32",
+    "unit_id": "u01",
+    "en": "sister",
+    "ru": "сестра",
+    "prompt_ru": "сестра",
+    "answers": [
+      "sister"
+    ],
+    "example_en": "I have a little sister.",
+    "example_ru": "У меня есть младшая сестра.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-33",
+    "unit_id": "u01",
+    "en": "brother",
+    "ru": "брат",
+    "prompt_ru": "брат",
+    "answers": [
+      "brother"
+    ],
+    "example_en": "My brother is ten years old.",
+    "example_ru": "Моему брату десять лет.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-34",
+    "unit_id": "u01",
+    "en": "family",
+    "ru": "семья",
+    "prompt_ru": "семья",
+    "answers": [
+      "family"
+    ],
+    "example_en": "My family lives in London.",
+    "example_ru": "Моя семья живёт в Лондоне.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-01",
+    "unit_id": "u01",
+    "en": "aunt",
+    "ru": "тётя",
+    "prompt_ru": "тётя",
+    "answers": [
+      "aunt"
+    ],
+    "example_en": "My aunt lives near us.",
+    "example_ru": "Моя тётя живёт рядом с нами.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-02",
+    "unit_id": "u01",
+    "en": "uncle",
+    "ru": "дядя",
+    "prompt_ru": "дядя",
+    "answers": [
+      "uncle"
+    ],
+    "example_en": "My uncle has a small dog.",
+    "example_ru": "У моего дяди маленькая собака.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-03",
+    "unit_id": "u01",
+    "en": "cousin",
+    "ru": "двоюродный брат или двоюродная сестра",
+    "prompt_ru": "двоюродный брат или сестра (одно слово)",
+    "answers": [
+      "cousin"
+    ],
+    "example_en": "My cousin Tom is my friend.",
+    "example_ru": "Мой двоюродный брат Том — мой друг.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-35",
+    "unit_id": "u01",
+    "en": "grandfather",
+    "ru": "дедушка",
+    "prompt_ru": "дедушка (нейтральное слово на grandf-)",
+    "answers": [
+      "grandfather"
+    ],
+    "example_en": "My grandfather is seventy years old.",
+    "example_ru": "Моему дедушке семьдесят лет.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-36",
+    "unit_id": "u01",
+    "en": "grandmother",
+    "ru": "бабушка",
+    "prompt_ru": "бабушка (нейтральное слово на grandm-)",
+    "answers": [
+      "grandmother"
+    ],
+    "example_en": "My grandmother has two cats.",
+    "example_ru": "У моей бабушки две кошки.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-37",
+    "unit_id": "u01",
+    "en": "child",
+    "ru": "ребёнок",
+    "prompt_ru": "ребёнок (одно слово на ch-)",
+    "answers": [
+      "child"
+    ],
+    "example_en": "The child is with his father.",
+    "example_ru": "Ребёнок со своим папой.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-38",
+    "unit_id": "u01",
+    "en": "baby",
+    "ru": "малыш",
+    "prompt_ru": "малыш (младенец)",
+    "answers": [
+      "baby"
+    ],
+    "example_en": "The baby is with her mother.",
+    "example_ru": "Малышка со своей мамой.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-39",
+    "unit_id": "u01",
+    "en": "name",
+    "ru": "имя",
+    "prompt_ru": "имя (одно слово на n)",
+    "answers": [
+      "name"
+    ],
+    "example_en": "My name is Ben Smith.",
+    "example_ru": "Меня зовут Бен Смит.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-11",
+    "unit_id": "u01",
+    "en": "passport",
+    "ru": "паспорт",
+    "prompt_ru": "паспорт",
+    "answers": [
+      "passport"
+    ],
+    "example_en": "This is my new passport.",
+    "example_ru": "Это мой новый паспорт.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-40",
+    "unit_id": "u01",
+    "en": "country",
+    "ru": "страна",
+    "prompt_ru": "страна (одно слово на c)",
+    "answers": [
+      "country"
+    ],
+    "example_en": "What country are you from?",
+    "example_ru": "Из какой ты страны?",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-41",
+    "unit_id": "u01",
+    "en": "tall",
+    "ru": "высокий",
+    "prompt_ru": "высокий ростом (о человеке)",
+    "answers": [
+      "tall"
+    ],
+    "example_en": "My sister is very tall.",
+    "example_ru": "Моя сестра очень высокая.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u01-42",
+    "unit_id": "u01",
+    "en": "hair",
+    "ru": "волосы",
+    "prompt_ru": "волосы (на голове)",
+    "answers": [
+      "hair"
+    ],
+    "example_en": "My sister has long hair.",
+    "example_ru": "У моей сестры длинные волосы.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-30",
+    "unit_id": "u02",
+    "en": "bathroom",
+    "ru": "ванная комната",
+    "prompt_ru": "ванная комната",
+    "answers": [
+      "bathroom"
+    ],
+    "example_en": "The bathroom is very small.",
+    "example_ru": "Ванная комната очень маленькая.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-12",
+    "unit_id": "u02",
+    "en": "bedroom",
+    "ru": "спальня",
+    "prompt_ru": "спальня",
+    "answers": [
+      "bedroom"
+    ],
+    "example_en": "My bedroom has two windows.",
+    "example_ru": "В моей спальне два окна.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-31",
+    "unit_id": "u02",
+    "en": "kitchen",
+    "ru": "кухня",
+    "prompt_ru": "кухня (комната)",
+    "answers": [
+      "kitchen"
+    ],
+    "example_en": "We eat in the kitchen.",
+    "example_ru": "Мы едим на кухне.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-32",
+    "unit_id": "u02",
+    "en": "bed",
+    "ru": "кровать",
+    "prompt_ru": "кровать",
+    "answers": [
+      "bed"
+    ],
+    "example_en": "This is my new bed.",
+    "example_ru": "Это моя новая кровать.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-33",
+    "unit_id": "u02",
+    "en": "chair",
+    "ru": "стул",
+    "prompt_ru": "стул (одно слово на ch-)",
+    "answers": [
+      "chair"
+    ],
+    "example_en": "This chair is for you.",
+    "example_ru": "Этот стул для тебя.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-34",
+    "unit_id": "u02",
+    "en": "table",
+    "ru": "стол",
+    "prompt_ru": "стол (одно слово на t)",
+    "answers": [
+      "table"
+    ],
+    "example_en": "Put it on the table.",
+    "example_ru": "Положи это на стол.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-35",
+    "unit_id": "u02",
+    "en": "window",
+    "ru": "окно",
+    "prompt_ru": "окно",
+    "answers": [
+      "window"
+    ],
+    "example_en": "Please open the window, Ben.",
+    "example_ru": "Пожалуйста, открой окно, Бен.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-36",
+    "unit_id": "u02",
+    "en": "door",
+    "ru": "дверь",
+    "prompt_ru": "дверь",
+    "answers": [
+      "door"
+    ],
+    "example_en": "Please close the door, Anna.",
+    "example_ru": "Пожалуйста, закрой дверь, Анна.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-37",
+    "unit_id": "u02",
+    "en": "floor",
+    "ru": "пол",
+    "prompt_ru": "пол (не потолок)",
+    "answers": [
+      "floor"
+    ],
+    "example_en": "My toys are on the floor.",
+    "example_ru": "Мои игрушки на полу.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-02",
+    "unit_id": "u02",
+    "en": "Wednesday",
+    "ru": "среда",
+    "prompt_ru": "среда (день недели)",
+    "answers": [
+      "Wednesday"
+    ],
+    "example_en": "Come to my house on Wednesday.",
+    "example_ru": "Приходи ко мне домой в среду.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-03",
+    "unit_id": "u02",
+    "en": "Thursday",
+    "ru": "четверг",
+    "prompt_ru": "четверг",
+    "answers": [
+      "Thursday"
+    ],
+    "example_en": "Can you come on Thursday?",
+    "example_ru": "Можешь прийти в четверг?",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-04",
+    "unit_id": "u02",
+    "en": "February",
+    "ru": "февраль",
+    "prompt_ru": "февраль",
+    "answers": [
+      "February"
+    ],
+    "example_en": "My birthday is in February.",
+    "example_ru": "Мой день рождения в феврале.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-05",
+    "unit_id": "u02",
+    "en": "August",
+    "ru": "август",
+    "prompt_ru": "август",
+    "answers": [
+      "August"
+    ],
+    "example_en": "We are at home in August.",
+    "example_ru": "В августе мы дома.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-06",
+    "unit_id": "u02",
+    "en": "autumn",
+    "ru": "осень",
+    "prompt_ru": "осень (британский вариант)",
+    "answers": [
+      "autumn"
+    ],
+    "example_en": "It is cold here in autumn.",
+    "example_ru": "Осенью здесь холодно.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-07",
+    "unit_id": "u02",
+    "en": "spring",
+    "ru": "весна",
+    "prompt_ru": "весна (время года)",
+    "answers": [
+      "spring"
+    ],
+    "example_en": "We play outside in spring.",
+    "example_ru": "Весной мы играем на улице.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-08",
+    "unit_id": "u02",
+    "en": "first",
+    "ru": "первый",
+    "prompt_ru": "первый (порядковое числительное)",
+    "answers": [
+      "first"
+    ],
+    "example_en": "Our first lesson is English.",
+    "example_ru": "Наш первый урок — английский.",
+    "part_of_speech": "числительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u02-38",
+    "unit_id": "u02",
+    "en": "home",
+    "ru": "дом",
+    "prompt_ru": "родной дом, место, где живёшь (не здание; на h)",
+    "answers": [
+      "home"
+    ],
+    "example_en": "My home is near the school.",
+    "example_ru": "Мой дом рядом со школой.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-30",
+    "unit_id": "u03",
+    "en": "car",
+    "ru": "легковой автомобиль",
+    "prompt_ru": "легковой автомобиль (одно слово на c)",
+    "answers": [
+      "car"
+    ],
+    "example_en": "My father has a red car.",
+    "example_ru": "У моего папы красная машина.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-31",
+    "unit_id": "u03",
+    "en": "bus",
+    "ru": "автобус",
+    "prompt_ru": "автобус",
+    "answers": [
+      "bus"
+    ],
+    "example_en": "We take the bus to school.",
+    "example_ru": "Мы ездим в школу на автобусе.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-15",
+    "unit_id": "u03",
+    "en": "train",
+    "ru": "поезд",
+    "prompt_ru": "поезд (вид транспорта)",
+    "answers": [
+      "train"
+    ],
+    "example_en": "The train is here now.",
+    "example_ru": "Поезд уже здесь.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-32",
+    "unit_id": "u03",
+    "en": "bike",
+    "ru": "велосипед",
+    "prompt_ru": "велосипед (короткое слово на b)",
+    "answers": [
+      "bike"
+    ],
+    "example_en": "This is my new bike.",
+    "example_ru": "Это мой новый велосипед.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-33",
+    "unit_id": "u03",
+    "en": "boat",
+    "ru": "лодка",
+    "prompt_ru": "лодка",
+    "answers": [
+      "boat"
+    ],
+    "example_en": "I can see a blue boat.",
+    "example_ru": "Я вижу синюю лодку.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-34",
+    "unit_id": "u03",
+    "en": "plane",
+    "ru": "самолёт",
+    "prompt_ru": "самолёт (короткое слово на p)",
+    "answers": [
+      "plane"
+    ],
+    "example_en": "We can see the plane.",
+    "example_ru": "Мы видим самолёт.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-35",
+    "unit_id": "u03",
+    "en": "taxi",
+    "ru": "такси",
+    "prompt_ru": "такси",
+    "answers": [
+      "taxi"
+    ],
+    "example_en": "We go to school by taxi.",
+    "example_ru": "Мы едем в школу на такси.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-36",
+    "unit_id": "u03",
+    "en": "airport",
+    "ru": "аэропорт",
+    "prompt_ru": "аэропорт",
+    "answers": [
+      "airport"
+    ],
+    "example_en": "The airport is near the city.",
+    "example_ru": "Аэропорт рядом с городом.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-37",
+    "unit_id": "u03",
+    "en": "station",
+    "ru": "станция",
+    "prompt_ru": "станция (одно слово на st-)",
+    "answers": [
+      "station"
+    ],
+    "example_en": "The train is at the station.",
+    "example_ru": "Поезд на станции.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-38",
+    "unit_id": "u03",
+    "en": "road",
+    "ru": "дорога",
+    "prompt_ru": "дорога для машин (одно слово на r)",
+    "answers": [
+      "road"
+    ],
+    "example_en": "There are cars on this road.",
+    "example_ru": "На этой дороге есть машины.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-39",
+    "unit_id": "u03",
+    "en": "street",
+    "ru": "улица",
+    "prompt_ru": "улица (не дорога вообще)",
+    "answers": [
+      "street"
+    ],
+    "example_en": "We live on a quiet street.",
+    "example_ru": "Мы живём на тихой улице.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-40",
+    "unit_id": "u03",
+    "en": "left",
+    "ru": "налево",
+    "prompt_ru": "налево (о направлении)",
+    "answers": [
+      "left"
+    ],
+    "example_en": "Turn left at the school.",
+    "example_ru": "У школы поверни налево.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-41",
+    "unit_id": "u03",
+    "en": "right",
+    "ru": "направо",
+    "prompt_ru": "направо (о направлении)",
+    "answers": [
+      "right"
+    ],
+    "example_en": "Turn right at the station.",
+    "example_ru": "У станции поверни направо.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-42",
+    "unit_id": "u03",
+    "en": "stop",
+    "ru": "остановиться",
+    "prompt_ru": "остановиться (глагол на s)",
+    "answers": [
+      "stop"
+    ],
+    "example_en": "Stop here and look both ways.",
+    "example_ru": "Остановись здесь и посмотри в обе стороны.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-43",
+    "unit_id": "u03",
+    "en": "drive",
+    "ru": "водить машину",
+    "prompt_ru": "водить машину (один глагол)",
+    "answers": [
+      "drive"
+    ],
+    "example_en": "My sister can drive a car.",
+    "example_ru": "Моя сестра умеет водить машину.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-44",
+    "unit_id": "u03",
+    "en": "walk",
+    "ru": "идти пешком",
+    "prompt_ru": "идти пешком (один глагол на w)",
+    "answers": [
+      "walk"
+    ],
+    "example_en": "I walk to school every day.",
+    "example_ru": "Я каждый день хожу в школу пешком.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u03-45",
+    "unit_id": "u03",
+    "en": "map",
+    "ru": "карта",
+    "prompt_ru": "карта местности (не банковская)",
+    "answers": [
+      "map"
+    ],
+    "example_en": "This is a map of London.",
+    "example_ru": "Это карта Лондона.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-30",
+    "unit_id": "u04",
+    "en": "morning",
+    "ru": "утро",
+    "prompt_ru": "Утро (одно слово, на m).",
+    "answers": [
+      "morning"
+    ],
+    "example_en": "I go to school in the morning.",
+    "example_ru": "Утром я иду в школу.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-31",
+    "unit_id": "u04",
+    "en": "afternoon",
+    "ru": "вторая половина дня",
+    "prompt_ru": "Вторая половина дня (одно слово, на a).",
+    "answers": [
+      "afternoon"
+    ],
+    "example_en": "We have English in the afternoon.",
+    "example_ru": "У нас английский во второй половине дня.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-32",
+    "unit_id": "u04",
+    "en": "evening",
+    "ru": "вечер",
+    "prompt_ru": "Вечер (одно слово, на e).",
+    "answers": [
+      "evening"
+    ],
+    "example_en": "We watch TV in the evening.",
+    "example_ru": "Вечером мы смотрим телевизор.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-33",
+    "unit_id": "u04",
+    "en": "night",
+    "ru": "ночь",
+    "prompt_ru": "Ночь (одно слово, на n).",
+    "answers": [
+      "night"
+    ],
+    "example_en": "I sleep well at night.",
+    "example_ru": "Ночью я хорошо сплю.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-34",
+    "unit_id": "u04",
+    "en": "breakfast",
+    "ru": "завтрак",
+    "prompt_ru": "Завтрак (одно слово, на b).",
+    "answers": [
+      "breakfast"
+    ],
+    "example_en": "I have breakfast at seven.",
+    "example_ru": "Я завтракаю в семь.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-35",
+    "unit_id": "u04",
+    "en": "lunch",
+    "ru": "обед",
+    "prompt_ru": "Обед (одно слово, на l).",
+    "answers": [
+      "lunch"
+    ],
+    "example_en": "We have lunch at school.",
+    "example_ru": "Мы обедаем в школе.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-36",
+    "unit_id": "u04",
+    "en": "dinner",
+    "ru": "ужин",
+    "prompt_ru": "Ужин (одно слово, на d).",
+    "answers": [
+      "dinner"
+    ],
+    "example_en": "I have dinner at six.",
+    "example_ru": "Я ужинаю в шесть.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-37",
+    "unit_id": "u04",
+    "en": "school",
+    "ru": "школа",
+    "prompt_ru": "Школа (одно слово, на s).",
+    "answers": [
+      "school"
+    ],
+    "example_en": "I go to school by bus.",
+    "example_ru": "Я езжу в школу на автобусе.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-38",
+    "unit_id": "u04",
+    "en": "homework",
+    "ru": "домашнее задание",
+    "prompt_ru": "Домашнее задание (одно слово, на h).",
+    "answers": [
+      "homework"
+    ],
+    "example_en": "I do my homework after school.",
+    "example_ru": "Я делаю домашнее задание после школы.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-39",
+    "unit_id": "u04",
+    "en": "lesson",
+    "ru": "урок",
+    "prompt_ru": "Урок (одно слово, на l).",
+    "answers": [
+      "lesson"
+    ],
+    "example_en": "Our first lesson starts at nine.",
+    "example_ru": "Наш первый урок начинается в девять.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-40",
+    "unit_id": "u04",
+    "en": "sleep",
+    "ru": "спать",
+    "prompt_ru": "Спать (одно слово, на s).",
+    "answers": [
+      "sleep"
+    ],
+    "example_en": "I sleep for eight hours.",
+    "example_ru": "Я сплю восемь часов.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-41",
+    "unit_id": "u04",
+    "en": "work",
+    "ru": "работать",
+    "prompt_ru": "Работать (одно слово, на w).",
+    "answers": [
+      "work"
+    ],
+    "example_en": "My mum works at home.",
+    "example_ru": "Моя мама работает дома.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-42",
+    "unit_id": "u04",
+    "en": "watch",
+    "ru": "смотреть (телевизор)",
+    "prompt_ru": "Смотреть (телевизор) (одно слово, на w).",
+    "answers": [
+      "watch"
+    ],
+    "example_en": "I watch TV after dinner.",
+    "example_ru": "Я смотрю телевизор после ужина.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-43",
+    "unit_id": "u04",
+    "en": "television",
+    "ru": "телевизор",
+    "prompt_ru": "Телевизор (полное слово на t, не сокращение).",
+    "answers": [
+      "television"
+    ],
+    "example_en": "We have a television at home.",
+    "example_ru": "У нас дома есть телевизор.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-44",
+    "unit_id": "u04",
+    "en": "usually",
+    "ru": "обычно",
+    "prompt_ru": "Обычно (одно слово, на u).",
+    "answers": [
+      "usually"
+    ],
+    "example_en": "I usually walk to school.",
+    "example_ru": "Я обычно хожу в школу пешком.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-45",
+    "unit_id": "u04",
+    "en": "early",
+    "ru": "рано",
+    "prompt_ru": "Рано (например, рано лечь спать; на e).",
+    "answers": [
+      "early"
+    ],
+    "example_en": "I go to bed early.",
+    "example_ru": "Я рано ложусь спать.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u04-46",
+    "unit_id": "u04",
+    "en": "late",
+    "ru": "поздно",
+    "prompt_ru": "Поздно (например, поздно поужинать; на l).",
+    "answers": [
+      "late"
+    ],
+    "example_en": "We have dinner late on Fridays.",
+    "example_ru": "По пятницам мы поздно ужинаем.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-30",
+    "unit_id": "u05",
+    "en": "birthday",
+    "ru": "день рождения",
+    "prompt_ru": "День рождения (одно слово, на b).",
+    "answers": [
+      "birthday"
+    ],
+    "example_en": "My birthday is in May.",
+    "example_ru": "Мой день рождения в мае.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-31",
+    "unit_id": "u05",
+    "en": "party",
+    "ru": "вечеринка",
+    "prompt_ru": "Вечеринка (одно слово, на p).",
+    "answers": [
+      "party"
+    ],
+    "example_en": "Are you coming to my party?",
+    "example_ru": "Ты придёшь на мою вечеринку?",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-32",
+    "unit_id": "u05",
+    "en": "present",
+    "ru": "подарок",
+    "prompt_ru": "Подарок (одно слово, на p).",
+    "answers": [
+      "present"
+    ],
+    "example_en": "This present is for you.",
+    "example_ru": "Этот подарок для тебя.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-33",
+    "unit_id": "u05",
+    "en": "cake",
+    "ru": "торт",
+    "prompt_ru": "Торт (одно слово, на c).",
+    "answers": [
+      "cake"
+    ],
+    "example_en": "Mum makes a cake for us.",
+    "example_ru": "Мама печёт для нас торт.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-34",
+    "unit_id": "u05",
+    "en": "card",
+    "ru": "открытка",
+    "prompt_ru": "Открытка (одно слово, на c).",
+    "answers": [
+      "card"
+    ],
+    "example_en": "I write my name on the card.",
+    "example_ru": "Я пишу своё имя на открытке.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-35",
+    "unit_id": "u05",
+    "en": "friend",
+    "ru": "друг",
+    "prompt_ru": "Друг (одно слово, на f).",
+    "answers": [
+      "friend"
+    ],
+    "example_en": "My friend is at the party.",
+    "example_ru": "Мой друг на вечеринке.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-36",
+    "unit_id": "u05",
+    "en": "music",
+    "ru": "музыка",
+    "prompt_ru": "Музыка (одно слово, на m).",
+    "answers": [
+      "music"
+    ],
+    "example_en": "We listen to music at the party.",
+    "example_ru": "На вечеринке мы слушаем музыку.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-37",
+    "unit_id": "u05",
+    "en": "dance",
+    "ru": "танцевать",
+    "prompt_ru": "Танцевать (одно слово, на d).",
+    "answers": [
+      "dance"
+    ],
+    "example_en": "I like to dance with my friends.",
+    "example_ru": "Мне нравится танцевать с друзьями.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-38",
+    "unit_id": "u05",
+    "en": "sing",
+    "ru": "петь",
+    "prompt_ru": "Петь (одно слово, на s).",
+    "answers": [
+      "sing"
+    ],
+    "example_en": "We sing a song together.",
+    "example_ru": "Мы вместе поём песню.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-39",
+    "unit_id": "u05",
+    "en": "song",
+    "ru": "песня",
+    "prompt_ru": "Песня (одно слово, на s).",
+    "answers": [
+      "song"
+    ],
+    "example_en": "This is my favourite song.",
+    "example_ru": "Это моя любимая песня.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-40",
+    "unit_id": "u05",
+    "en": "bring",
+    "ru": "приносить",
+    "prompt_ru": "Приносить с собой (глагол на b).",
+    "answers": [
+      "bring"
+    ],
+    "example_en": "Please bring a book to the party.",
+    "example_ru": "Пожалуйста, принеси книгу на вечеринку.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-41",
+    "unit_id": "u05",
+    "en": "give",
+    "ru": "давать",
+    "prompt_ru": "Давать, передавать (например, подарок; на g).",
+    "answers": [
+      "give"
+    ],
+    "example_en": "I give Tom a birthday card.",
+    "example_ru": "Я дарю Тому открытку на день рождения.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-42",
+    "unit_id": "u05",
+    "en": "make",
+    "ru": "делать",
+    "prompt_ru": "Делать, создавать (например, открытку; на m).",
+    "answers": [
+      "make"
+    ],
+    "example_en": "We make cards for the party.",
+    "example_ru": "Мы делаем открытки для вечеринки.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-43",
+    "unit_id": "u05",
+    "en": "wear",
+    "ru": "носить (одежду)",
+    "prompt_ru": "Носить (одежду) (одно слово, на w).",
+    "answers": [
+      "wear"
+    ],
+    "example_en": "I wear dresses to parties.",
+    "example_ru": "На вечеринки я надеваю платья.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-44",
+    "unit_id": "u05",
+    "en": "dress",
+    "ru": "платье",
+    "prompt_ru": "Платье (одно слово, на d).",
+    "answers": [
+      "dress"
+    ],
+    "example_en": "She has a new red dress.",
+    "example_ru": "У неё новое красное платье.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-45",
+    "unit_id": "u05",
+    "en": "beautiful",
+    "ru": "красивый",
+    "prompt_ru": "Красивый (одно слово, на b).",
+    "answers": [
+      "beautiful"
+    ],
+    "example_en": "What a beautiful dress!",
+    "example_ru": "Какое красивое платье!",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u05-46",
+    "unit_id": "u05",
+    "en": "special",
+    "ru": "особенный",
+    "prompt_ru": "Особенный (одно слово, на s).",
+    "answers": [
+      "special"
+    ],
+    "example_en": "Today is a special day.",
+    "example_ru": "Сегодня особенный день.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-30",
+    "unit_id": "u06",
+    "en": "football",
+    "ru": "футбол",
+    "prompt_ru": "Футбол (одно слово, на f).",
+    "answers": [
+      "football"
+    ],
+    "example_en": "We play football after school.",
+    "example_ru": "Мы играем в футбол после школы.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-31",
+    "unit_id": "u06",
+    "en": "club",
+    "ru": "клуб (по интересам)",
+    "prompt_ru": "Клуб (по интересам) (одно слово, на c).",
+    "answers": [
+      "club"
+    ],
+    "example_en": "I go to a music club.",
+    "example_ru": "Я хожу в музыкальный клуб.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-32",
+    "unit_id": "u06",
+    "en": "tennis",
+    "ru": "теннис",
+    "prompt_ru": "Теннис (одно слово, на t).",
+    "answers": [
+      "tennis"
+    ],
+    "example_en": "I play tennis with my sister.",
+    "example_ru": "Я играю в теннис с сестрой.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-33",
+    "unit_id": "u06",
+    "en": "sport",
+    "ru": "спорт",
+    "prompt_ru": "Спорт (одно слово, на s).",
+    "answers": [
+      "sport"
+    ],
+    "example_en": "Tennis is my favourite sport.",
+    "example_ru": "Теннис — мой любимый вид спорта.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-34",
+    "unit_id": "u06",
+    "en": "game",
+    "ru": "игра",
+    "prompt_ru": "Игра (одно слово, на g).",
+    "answers": [
+      "game"
+    ],
+    "example_en": "This game is fun to play.",
+    "example_ru": "В эту игру весело играть.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-35",
+    "unit_id": "u06",
+    "en": "team",
+    "ru": "команда",
+    "prompt_ru": "Команда (одно слово, на t).",
+    "answers": [
+      "team"
+    ],
+    "example_en": "Our team plays on Saturday.",
+    "example_ru": "Наша команда играет в субботу.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-36",
+    "unit_id": "u06",
+    "en": "swim",
+    "ru": "плавать",
+    "prompt_ru": "Плавать (одно слово, на s).",
+    "answers": [
+      "swim"
+    ],
+    "example_en": "I swim with my brother.",
+    "example_ru": "Я плаваю вместе с братом.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-37",
+    "unit_id": "u06",
+    "en": "read",
+    "ru": "читать",
+    "prompt_ru": "Читать (одно слово, на r).",
+    "answers": [
+      "read"
+    ],
+    "example_en": "I read books in the evening.",
+    "example_ru": "Я читаю книги по вечерам.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-38",
+    "unit_id": "u06",
+    "en": "draw",
+    "ru": "рисовать",
+    "prompt_ru": "Рисовать карандашом (глагол на d).",
+    "answers": [
+      "draw"
+    ],
+    "example_en": "I draw cats with a pencil.",
+    "example_ru": "Я рисую кошек карандашом.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-39",
+    "unit_id": "u06",
+    "en": "paint",
+    "ru": "рисовать красками",
+    "prompt_ru": "Рисовать красками (глагол на p).",
+    "answers": [
+      "paint"
+    ],
+    "example_en": "I paint pictures at home.",
+    "example_ru": "Дома я рисую картины красками.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-40",
+    "unit_id": "u06",
+    "en": "play",
+    "ru": "играть",
+    "prompt_ru": "Играть (одно слово, на p).",
+    "answers": [
+      "play"
+    ],
+    "example_en": "We play in the park.",
+    "example_ru": "Мы играем в парке.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-41",
+    "unit_id": "u06",
+    "en": "hobby",
+    "ru": "увлечение",
+    "prompt_ru": "Увлечение (одно слово, на h).",
+    "answers": [
+      "hobby"
+    ],
+    "example_en": "My hobby is reading books.",
+    "example_ru": "Моё увлечение — чтение книг.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-42",
+    "unit_id": "u06",
+    "en": "guitar",
+    "ru": "гитара",
+    "prompt_ru": "Гитара (одно слово, на g).",
+    "answers": [
+      "guitar"
+    ],
+    "example_en": "I play the guitar after school.",
+    "example_ru": "Я играю на гитаре после школы.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-43",
+    "unit_id": "u06",
+    "en": "piano",
+    "ru": "пианино",
+    "prompt_ru": "Пианино (одно слово, на p).",
+    "answers": [
+      "piano"
+    ],
+    "example_en": "Anna plays the piano at home.",
+    "example_ru": "Анна играет дома на пианино.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-44",
+    "unit_id": "u06",
+    "en": "film",
+    "ru": "фильм",
+    "prompt_ru": "Фильм (одно слово, на f).",
+    "answers": [
+      "film"
+    ],
+    "example_en": "We watch a film on Sundays.",
+    "example_ru": "По воскресеньям мы смотрим фильм.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-45",
+    "unit_id": "u06",
+    "en": "fun",
+    "ru": "веселье",
+    "prompt_ru": "Веселье (одно слово, на f).",
+    "answers": [
+      "fun"
+    ],
+    "example_en": "We have fun at the club.",
+    "example_ru": "В клубе нам весело.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u06-46",
+    "unit_id": "u06",
+    "en": "favourite",
+    "ru": "любимый",
+    "prompt_ru": "Любимый (одно слово, британское написание).",
+    "answers": [
+      "favourite"
+    ],
+    "example_en": "My favourite game is football.",
+    "example_ru": "Моя любимая игра — футбол.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-30",
+    "unit_id": "u07",
+    "en": "yesterday",
+    "ru": "вчера",
+    "prompt_ru": "Вчера (одно слово, на y).",
+    "answers": [
+      "yesterday"
+    ],
+    "example_en": "I was at home yesterday.",
+    "example_ru": "Я был дома вчера.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-31",
+    "unit_id": "u07",
+    "en": "ago",
+    "ru": "назад (о времени)",
+    "prompt_ru": "Назад (о времени) (одно слово, на a).",
+    "answers": [
+      "ago"
+    ],
+    "example_en": "It was two years ago.",
+    "example_ru": "Это было два года назад.",
+    "part_of_speech": "наречие",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-32",
+    "unit_id": "u07",
+    "en": "old",
+    "ru": "старый",
+    "prompt_ru": "Старый (одно слово, на o).",
+    "answers": [
+      "old"
+    ],
+    "example_en": "This is an old photo.",
+    "example_ru": "Это старая фотография.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-33",
+    "unit_id": "u07",
+    "en": "young",
+    "ru": "молодой",
+    "prompt_ru": "Молодой (одно слово, на y).",
+    "answers": [
+      "young"
+    ],
+    "example_en": "He looks young in this photo.",
+    "example_ru": "На этой фотографии он выглядит молодым.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-34",
+    "unit_id": "u07",
+    "en": "afraid",
+    "ru": "испуганный; бояться (be afraid of)",
+    "prompt_ru": "испуганный, испытывающий страх (на a)",
+    "answers": [
+      "afraid"
+    ],
+    "example_en": "I am afraid of that dog.",
+    "example_ru": "Я боюсь той собаки.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-35",
+    "unit_id": "u07",
+    "en": "happy",
+    "ru": "счастливый",
+    "prompt_ru": "Счастливый (одно слово, на h).",
+    "answers": [
+      "happy"
+    ],
+    "example_en": "She was happy at school.",
+    "example_ru": "В школе она была счастлива.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-36",
+    "unit_id": "u07",
+    "en": "sad",
+    "ru": "грустный",
+    "prompt_ru": "Грустный (одно слово, на s).",
+    "answers": [
+      "sad"
+    ],
+    "example_en": "Tom is sad today.",
+    "example_ru": "Тому сегодня грустно.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-37",
+    "unit_id": "u07",
+    "en": "tired",
+    "ru": "уставший",
+    "prompt_ru": "Уставший (одно слово, на t).",
+    "answers": [
+      "tired"
+    ],
+    "example_en": "I was tired after the game.",
+    "example_ru": "Я устал после игры.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-38",
+    "unit_id": "u07",
+    "en": "famous",
+    "ru": "известный",
+    "prompt_ru": "Известный (одно слово, на f).",
+    "answers": [
+      "famous"
+    ],
+    "example_en": "She is a famous doctor.",
+    "example_ru": "Она известный врач.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-39",
+    "unit_id": "u07",
+    "en": "actor",
+    "ru": "актёр",
+    "prompt_ru": "Актёр (одно слово, на a).",
+    "answers": [
+      "actor"
+    ],
+    "example_en": "My uncle is an actor.",
+    "example_ru": "Мой дядя — актёр.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-40",
+    "unit_id": "u07",
+    "en": "story",
+    "ru": "рассказ",
+    "prompt_ru": "Рассказ (одно слово, на s).",
+    "answers": [
+      "story"
+    ],
+    "example_en": "My dad tells a funny story.",
+    "example_ru": "Мой папа рассказывает смешную историю.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-41",
+    "unit_id": "u07",
+    "en": "photo",
+    "ru": "фотография",
+    "prompt_ru": "Фотография (одно слово, на p).",
+    "answers": [
+      "photo"
+    ],
+    "example_en": "Look at our school photo.",
+    "example_ru": "Посмотри на нашу школьную фотографию.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-42",
+    "unit_id": "u07",
+    "en": "year",
+    "ru": "год",
+    "prompt_ru": "Год (одно слово, на y).",
+    "answers": [
+      "year"
+    ],
+    "example_en": "I was ten last year.",
+    "example_ru": "В прошлом году мне было десять лет.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-43",
+    "unit_id": "u07",
+    "en": "age",
+    "ru": "возраст",
+    "prompt_ru": "Возраст (одно слово, на a).",
+    "answers": [
+      "age"
+    ],
+    "example_en": "Write your name and age here.",
+    "example_ru": "Напиши здесь своё имя и возраст.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-44",
+    "unit_id": "u07",
+    "en": "die",
+    "ru": "умирать",
+    "prompt_ru": "Умирать (глагол на d).",
+    "answers": [
+      "die"
+    ],
+    "example_en": "Some plants die in winter.",
+    "example_ru": "Некоторые растения зимой погибают.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-45",
+    "unit_id": "u07",
+    "en": "live",
+    "ru": "жить",
+    "prompt_ru": "Жить, проживать где-то (глагол на l).",
+    "answers": [
+      "live"
+    ],
+    "example_en": "My grandparents live in London.",
+    "example_ru": "Мои бабушка и дедушка живут в Лондоне.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u07-46",
+    "unit_id": "u07",
+    "en": "remember",
+    "ru": "помнить",
+    "prompt_ru": "Помнить (одно слово, на r).",
+    "answers": [
+      "remember"
+    ],
+    "example_en": "I remember my first teacher.",
+    "example_ru": "Я помню своего первого учителя.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-01",
+    "unit_id": "u08",
+    "en": "flat",
+    "ru": "квартира",
+    "prompt_ru": "Квартира (британское слово).",
+    "answers": [
+      "flat"
+    ],
+    "example_en": "We live in a small flat.",
+    "example_ru": "Мы живём в маленькой квартире.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-31",
+    "unit_id": "u08",
+    "en": "building",
+    "ru": "здание",
+    "prompt_ru": "здание",
+    "answers": [
+      "building"
+    ],
+    "example_en": "This building is very old.",
+    "example_ru": "Это здание очень старое.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-32",
+    "unit_id": "u08",
+    "en": "rule",
+    "ru": "правило",
+    "prompt_ru": "правило (как вести себя; на r)",
+    "answers": [
+      "rule"
+    ],
+    "example_en": "This rule is for everyone.",
+    "example_ru": "Это правило для всех.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-07",
+    "unit_id": "u08",
+    "en": "library",
+    "ru": "библиотека",
+    "prompt_ru": "библиотека",
+    "answers": [
+      "library"
+    ],
+    "example_en": "The library is near my home.",
+    "example_ru": "Библиотека рядом с моим домом.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-34",
+    "unit_id": "u08",
+    "en": "bank",
+    "ru": "банк",
+    "prompt_ru": "банк (где хранят деньги)",
+    "answers": [
+      "bank"
+    ],
+    "example_en": "The bank is next to the library.",
+    "example_ru": "Банк находится рядом с библиотекой.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-35",
+    "unit_id": "u08",
+    "en": "hospital",
+    "ru": "больница",
+    "prompt_ru": "больница",
+    "answers": [
+      "hospital"
+    ],
+    "example_en": "My sister works in a hospital.",
+    "example_ru": "Моя сестра работает в больнице.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-36",
+    "unit_id": "u08",
+    "en": "park",
+    "ru": "парк",
+    "prompt_ru": "парк (место для прогулок)",
+    "answers": [
+      "park"
+    ],
+    "example_en": "The park is near our school.",
+    "example_ru": "Парк находится рядом с нашей школой.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-37",
+    "unit_id": "u08",
+    "en": "restaurant",
+    "ru": "ресторан",
+    "prompt_ru": "ресторан",
+    "answers": [
+      "restaurant"
+    ],
+    "example_en": "We eat in this restaurant.",
+    "example_ru": "Мы едим в этом ресторане.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-38",
+    "unit_id": "u08",
+    "en": "centre",
+    "ru": "центр",
+    "prompt_ru": "Центр города (одно слово, британское написание).",
+    "answers": [
+      "centre"
+    ],
+    "example_en": "I live in the town centre.",
+    "example_ru": "Я живу в центре города.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-39",
+    "unit_id": "u08",
+    "en": "town",
+    "ru": "небольшой город",
+    "prompt_ru": "небольшой город",
+    "answers": [
+      "town"
+    ],
+    "example_en": "My town has a nice park.",
+    "example_ru": "В моём городе есть хороший парк.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-40",
+    "unit_id": "u08",
+    "en": "wall",
+    "ru": "стена",
+    "prompt_ru": "стена",
+    "answers": [
+      "wall"
+    ],
+    "example_en": "The wall is blue and white.",
+    "example_ru": "Стена сине-белая.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-41",
+    "unit_id": "u08",
+    "en": "clean",
+    "ru": "чистый",
+    "prompt_ru": "чистый",
+    "answers": [
+      "clean"
+    ],
+    "example_en": "This floor is clean now.",
+    "example_ru": "Теперь этот пол чистый.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-42",
+    "unit_id": "u08",
+    "en": "dirty",
+    "ru": "грязный",
+    "prompt_ru": "грязный",
+    "answers": [
+      "dirty"
+    ],
+    "example_en": "Your shoes are very dirty.",
+    "example_ru": "Твои ботинки очень грязные.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-43",
+    "unit_id": "u08",
+    "en": "quiet",
+    "ru": "тихий",
+    "prompt_ru": "тихий (где нет шума)",
+    "answers": [
+      "quiet"
+    ],
+    "example_en": "Please be quiet in the library.",
+    "example_ru": "Пожалуйста, не шумите в библиотеке.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-44",
+    "unit_id": "u08",
+    "en": "open",
+    "ru": "открытый",
+    "prompt_ru": "открытый (о двери)",
+    "answers": [
+      "open"
+    ],
+    "example_en": "The front door is open.",
+    "example_ru": "Входная дверь открыта.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u08-45",
+    "unit_id": "u08",
+    "en": "must",
+    "ru": "должен",
+    "prompt_ru": "должен (обязательное правило, один глагол)",
+    "answers": [
+      "must"
+    ],
+    "example_en": "You must be quiet here.",
+    "example_ru": "Здесь нужно соблюдать тишину.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-30",
+    "unit_id": "u09",
+    "en": "apple",
+    "ru": "яблоко",
+    "prompt_ru": "яблоко",
+    "answers": [
+      "apple"
+    ],
+    "example_en": "I have an apple for lunch.",
+    "example_ru": "На обед у меня яблоко.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-31",
+    "unit_id": "u09",
+    "en": "bread",
+    "ru": "хлеб",
+    "prompt_ru": "хлеб",
+    "answers": [
+      "bread"
+    ],
+    "example_en": "I like bread with cheese.",
+    "example_ru": "Мне нравится хлеб с сыром.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-32",
+    "unit_id": "u09",
+    "en": "milk",
+    "ru": "молоко",
+    "prompt_ru": "молоко",
+    "answers": [
+      "milk"
+    ],
+    "example_en": "I drink milk every morning.",
+    "example_ru": "Я пью молоко каждое утро.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-33",
+    "unit_id": "u09",
+    "en": "water",
+    "ru": "вода",
+    "prompt_ru": "вода",
+    "answers": [
+      "water"
+    ],
+    "example_en": "Can I have some water?",
+    "example_ru": "Можно мне воды?",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-34",
+    "unit_id": "u09",
+    "en": "egg",
+    "ru": "яйцо",
+    "prompt_ru": "яйцо",
+    "answers": [
+      "egg"
+    ],
+    "example_en": "I eat an egg for breakfast.",
+    "example_ru": "На завтрак я ем яйцо.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-35",
+    "unit_id": "u09",
+    "en": "rice",
+    "ru": "рис",
+    "prompt_ru": "рис",
+    "answers": [
+      "rice"
+    ],
+    "example_en": "We have rice for dinner.",
+    "example_ru": "На ужин у нас рис.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-36",
+    "unit_id": "u09",
+    "en": "tea",
+    "ru": "чай",
+    "prompt_ru": "чай",
+    "answers": [
+      "tea"
+    ],
+    "example_en": "My mum likes tea with milk.",
+    "example_ru": "Моя мама любит чай с молоком.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-37",
+    "unit_id": "u09",
+    "en": "juice",
+    "ru": "сок",
+    "prompt_ru": "сок (например, яблочный)",
+    "answers": [
+      "juice"
+    ],
+    "example_en": "I want some orange juice.",
+    "example_ru": "Я хочу апельсинового сока.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-38",
+    "unit_id": "u09",
+    "en": "cheese",
+    "ru": "сыр",
+    "prompt_ru": "сыр",
+    "answers": [
+      "cheese"
+    ],
+    "example_en": "Can I have some cheese?",
+    "example_ru": "Можно мне сыра?",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-39",
+    "unit_id": "u09",
+    "en": "fish",
+    "ru": "рыба",
+    "prompt_ru": "рыба (как еда)",
+    "answers": [
+      "fish"
+    ],
+    "example_en": "We have fish for lunch.",
+    "example_ru": "На обед у нас рыба.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-40",
+    "unit_id": "u09",
+    "en": "chicken",
+    "ru": "курица",
+    "prompt_ru": "курица (куриное мясо)",
+    "answers": [
+      "chicken"
+    ],
+    "example_en": "I like chicken with rice.",
+    "example_ru": "Мне нравится курица с рисом.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-41",
+    "unit_id": "u09",
+    "en": "meat",
+    "ru": "мясо",
+    "prompt_ru": "мясо",
+    "answers": [
+      "meat"
+    ],
+    "example_en": "I don't eat meat.",
+    "example_ru": "Я не ем мясо.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-42",
+    "unit_id": "u09",
+    "en": "potato",
+    "ru": "картофелина",
+    "prompt_ru": "картофелина (одна штука)",
+    "answers": [
+      "potato"
+    ],
+    "example_en": "This potato is very big.",
+    "example_ru": "Эта картофелина очень большая.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-43",
+    "unit_id": "u09",
+    "en": "salad",
+    "ru": "салат",
+    "prompt_ru": "салат (блюдо)",
+    "answers": [
+      "salad"
+    ],
+    "example_en": "She makes a salad for lunch.",
+    "example_ru": "Она готовит салат на обед.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-44",
+    "unit_id": "u09",
+    "en": "sugar",
+    "ru": "сахар",
+    "prompt_ru": "сахар",
+    "answers": [
+      "sugar"
+    ],
+    "example_en": "I don't put sugar in tea.",
+    "example_ru": "Я не кладу сахар в чай.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-45",
+    "unit_id": "u09",
+    "en": "cook",
+    "ru": "готовить",
+    "prompt_ru": "готовить (еду, глагол)",
+    "answers": [
+      "cook"
+    ],
+    "example_en": "I cook dinner with Dad.",
+    "example_ru": "Я готовлю ужин вместе с папой.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u09-46",
+    "unit_id": "u09",
+    "en": "sandwich",
+    "ru": "сэндвич",
+    "prompt_ru": "сэндвич",
+    "answers": [
+      "sandwich"
+    ],
+    "example_en": "I have a cheese sandwich.",
+    "example_ru": "У меня сэндвич с сыром.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-30",
+    "unit_id": "u10",
+    "en": "holiday",
+    "ru": "отпуск, отдых",
+    "prompt_ru": "Отпуск, отдых (быть на отдыхе: to be on …).",
+    "answers": [
+      "holiday"
+    ],
+    "example_en": "We are on holiday now.",
+    "example_ru": "Мы сейчас на отдыхе.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-31",
+    "unit_id": "u10",
+    "en": "hotel",
+    "ru": "гостиница",
+    "prompt_ru": "гостиница",
+    "answers": [
+      "hotel"
+    ],
+    "example_en": "Our hotel is near the beach.",
+    "example_ru": "Наша гостиница рядом с пляжем.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-32",
+    "unit_id": "u10",
+    "en": "trip",
+    "ru": "поездка",
+    "prompt_ru": "поездка, короткое путешествие (на t)",
+    "answers": [
+      "trip"
+    ],
+    "example_en": "Our trip starts on Friday.",
+    "example_ru": "Наша поездка начинается в пятницу.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-33",
+    "unit_id": "u10",
+    "en": "beach",
+    "ru": "пляж",
+    "prompt_ru": "пляж",
+    "answers": [
+      "beach"
+    ],
+    "example_en": "The children are on the beach.",
+    "example_ru": "Дети на пляже.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-34",
+    "unit_id": "u10",
+    "en": "sea",
+    "ru": "море",
+    "prompt_ru": "море",
+    "answers": [
+      "sea"
+    ],
+    "example_en": "The sea is cold today.",
+    "example_ru": "Сегодня море холодное.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-35",
+    "unit_id": "u10",
+    "en": "sun",
+    "ru": "солнце",
+    "prompt_ru": "солнце",
+    "answers": [
+      "sun"
+    ],
+    "example_en": "I can see the sun.",
+    "example_ru": "Я вижу солнце.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-36",
+    "unit_id": "u10",
+    "en": "rain",
+    "ru": "дождь",
+    "prompt_ru": "дождь (существительное)",
+    "answers": [
+      "rain"
+    ],
+    "example_en": "I don't like the rain.",
+    "example_ru": "Я не люблю дождь.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-37",
+    "unit_id": "u10",
+    "en": "snow",
+    "ru": "снег",
+    "prompt_ru": "снег (существительное)",
+    "answers": [
+      "snow"
+    ],
+    "example_en": "There is snow in the park.",
+    "example_ru": "В парке лежит снег.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-38",
+    "unit_id": "u10",
+    "en": "summer",
+    "ru": "лето",
+    "prompt_ru": "лето (время года)",
+    "answers": [
+      "summer"
+    ],
+    "example_en": "We go to Spain in summer.",
+    "example_ru": "Летом мы ездим в Испанию.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-39",
+    "unit_id": "u10",
+    "en": "winter",
+    "ru": "зима",
+    "prompt_ru": "зима (время года)",
+    "answers": [
+      "winter"
+    ],
+    "example_en": "We stay at home in winter.",
+    "example_ru": "Зимой мы остаёмся дома.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-40",
+    "unit_id": "u10",
+    "en": "cold",
+    "ru": "холодный",
+    "prompt_ru": "холодный (о погоде)",
+    "answers": [
+      "cold"
+    ],
+    "example_en": "It is cold outside today.",
+    "example_ru": "Сегодня на улице холодно.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-41",
+    "unit_id": "u10",
+    "en": "hot",
+    "ru": "жаркий",
+    "prompt_ru": "жаркий (о погоде)",
+    "answers": [
+      "hot"
+    ],
+    "example_en": "It is hot at the beach.",
+    "example_ru": "На пляже жарко.",
+    "part_of_speech": "прилагательное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-42",
+    "unit_id": "u10",
+    "en": "weather",
+    "ru": "погода",
+    "prompt_ru": "погода",
+    "answers": [
+      "weather"
+    ],
+    "example_en": "The weather is good today.",
+    "example_ru": "Сегодня хорошая погода.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-43",
+    "unit_id": "u10",
+    "en": "visit",
+    "ru": "посещать",
+    "prompt_ru": "посещать (место, глагол на v)",
+    "answers": [
+      "visit"
+    ],
+    "example_en": "We want to visit London.",
+    "example_ru": "Мы хотим посетить Лондон.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-44",
+    "unit_id": "u10",
+    "en": "travel",
+    "ru": "путешествовать",
+    "prompt_ru": "путешествовать (глагол на t)",
+    "answers": [
+      "travel"
+    ],
+    "example_en": "We travel in the summer.",
+    "example_ru": "Мы путешествуем летом.",
+    "part_of_speech": "глагол",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-45",
+    "unit_id": "u10",
+    "en": "weekend",
+    "ru": "выходные",
+    "prompt_ru": "Одни выходные (суббота и воскресенье).",
+    "answers": [
+      "weekend"
+    ],
+    "example_en": "We are home at the weekend.",
+    "example_ru": "На выходных мы дома.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  },
+  {
+    "id": "u10-46",
+    "unit_id": "u10",
+    "en": "mountain",
+    "ru": "гора",
+    "prompt_ru": "гора (существительное)",
+    "answers": [
+      "mountain"
+    ],
+    "example_en": "We can see a mountain.",
+    "example_ru": "Мы видим гору.",
+    "part_of_speech": "существительное",
+    "cefr": "A1",
+    "a1_source": "Oxford 3000"
+  }
+]

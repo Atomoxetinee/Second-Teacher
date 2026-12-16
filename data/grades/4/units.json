@@ -1,0 +1,82 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — Family & friends!",
+    "topics": [
+      "внешность, характер и описание друга"
+    ],
+    "title_ru": "Семья и друзья",
+    "title_en": "Family & friends!"
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — A working day!",
+    "topics": [
+      "профессии, места работы и повседневные дела"
+    ],
+    "title_ru": "Рабочий день",
+    "title_en": "A working day!"
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — Tasty treats!",
+    "topics": [
+      "продукты, упаковки и количество"
+    ],
+    "title_ru": "Вкусные угощения",
+    "title_en": "Tasty treats!"
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — At the zoo!",
+    "topics": [
+      "дикие животные, повадки и сравнение"
+    ],
+    "title_ru": "В зоопарке",
+    "title_en": "At the zoo!"
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — Where were you yesterday?",
+    "topics": [
+      "места, чувства и разговор о прошлом"
+    ],
+    "title_ru": "Где ты был вчера?",
+    "title_en": "Where were you yesterday?"
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Tell the tale!",
+    "topics": [
+      "сказки, события в прошлом и пересказ"
+    ],
+    "title_ru": "Расскажи сказку",
+    "title_en": "Tell the tale!"
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — Days to remember!",
+    "topics": [
+      "события года и яркие воспоминания"
+    ],
+    "title_ru": "Памятные дни",
+    "title_en": "Days to remember!"
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — Places to go!",
+    "topics": [
+      "страны, планы на каникулы и вещи в дорогу"
+    ],
+    "title_ru": "Куда поехать",
+    "title_en": "Places to go!"
+  }
+]

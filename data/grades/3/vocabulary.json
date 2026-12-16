@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "u01-01",
+    "unit_id": "u01",
+    "en": "school",
+    "ru": "школа",
+    "prompt_ru": "школа",
+    "answers": [
+      "school"
+    ],
+    "example_en": "I walk to school.",
+    "example_ru": "Я иду в школу пешком.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-02",
+    "unit_id": "u01",
+    "en": "pencil",
+    "ru": "карандаш",
+    "prompt_ru": "карандаш",
+    "answers": [
+      "pencil"
+    ],
+    "example_en": "This is my pencil.",
+    "example_ru": "Это мой карандаш.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-03",
+    "unit_id": "u01",
+    "en": "pen",
+    "ru": "ручка",
+    "prompt_ru": "ручка (для письма)",
+    "answers": [
+      "pen"
+    ],
+    "example_en": "My pen is blue.",
+    "example_ru": "Моя ручка синяя.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-04",
+    "unit_id": "u01",
+    "en": "ruler",
+    "ru": "линейка",
+    "prompt_ru": "линейка",
+    "answers": [
+      "ruler"
+    ],
+    "example_en": "I need a ruler.",
+    "example_ru": "Мне нужна линейка.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-05",
+    "unit_id": "u01",
+    "en": "rubber",
+    "ru": "ластик",
+    "prompt_ru": "ластик (британский вариант)",
+    "answers": [
+      "rubber"
+    ],
+    "example_en": "Can I borrow your rubber?",
+    "example_ru": "Можно взять твой ластик?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-06",
+    "unit_id": "u01",
+    "en": "schoolbag",
+    "ru": "школьная сумка",
+    "prompt_ru": "школьная сумка (одно слово)",
+    "answers": [
+      "schoolbag"
+    ],
+    "example_en": "My schoolbag is heavy.",
+    "example_ru": "Моя школьная сумка тяжёлая.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-07",
+    "unit_id": "u01",
+    "en": "maths",
+    "ru": "математика",
+    "prompt_ru": "математика (британский школьный предмет)",
+    "answers": [
+      "maths"
+    ],
+    "example_en": "I like maths.",
+    "example_ru": "Я люблю математику.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-08",
+    "unit_id": "u01",
+    "en": "English",
+    "ru": "английский язык",
+    "prompt_ru": "английский язык",
+    "answers": [
+      "English"
+    ],
+    "example_en": "We have English today.",
+    "example_ru": "Сегодня у нас английский.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u01-09",
+    "unit_id": "u01",
+    "en": "twelve",
+    "ru": "двенадцать",
+    "prompt_ru": "двенадцать",
+    "answers": [
+      "twelve"
+    ],
+    "example_en": "There are twelve pencils.",
+    "example_ru": "Здесь двенадцать карандашей.",
+    "part_of_speech": "числительное"
+  },
+  {
+    "id": "u01-10",
+    "unit_id": "u01",
+    "en": "twenty",
+    "ru": "двадцать",
+    "prompt_ru": "двадцать",
+    "answers": [
+      "twenty"
+    ],
+    "example_en": "I have twenty stickers.",
+    "example_ru": "У меня двадцать наклеек.",
+    "part_of_speech": "числительное"
+  },
+  {
+    "id": "u02-01",
+    "unit_id": "u02",
+    "en": "family",
+    "ru": "семья",
+    "prompt_ru": "семья",
+    "answers": [
+      "family"
+    ],
+    "example_en": "This is my family.",
+    "example_ru": "Это моя семья.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-02",
+    "unit_id": "u02",
+    "en": "mother",
+    "ru": "мать",
+    "prompt_ru": "мать (на m)",
+    "answers": [
+      "mother"
+    ],
+    "example_en": "My mother likes music.",
+    "example_ru": "Моя мама любит музыку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-03",
+    "unit_id": "u02",
+    "en": "father",
+    "ru": "отец",
+    "prompt_ru": "отец (на f)",
+    "answers": [
+      "father"
+    ],
+    "example_en": "My father can cook.",
+    "example_ru": "Мой папа умеет готовить.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-04",
+    "unit_id": "u02",
+    "en": "sister",
+    "ru": "сестра",
+    "prompt_ru": "сестра",
+    "answers": [
+      "sister"
+    ],
+    "example_en": "My sister is nine.",
+    "example_ru": "Моей сестре девять лет.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-05",
+    "unit_id": "u02",
+    "en": "brother",
+    "ru": "брат",
+    "prompt_ru": "брат",
+    "answers": [
+      "brother"
+    ],
+    "example_en": "My brother plays football.",
+    "example_ru": "Мой брат играет в футбол.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-06",
+    "unit_id": "u02",
+    "en": "grandmother",
+    "ru": "бабушка",
+    "prompt_ru": "бабушка (полная форма)",
+    "answers": [
+      "grandmother"
+    ],
+    "example_en": "My grandmother lives near us.",
+    "example_ru": "Моя бабушка живёт рядом с нами.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-07",
+    "unit_id": "u02",
+    "en": "grandfather",
+    "ru": "дедушка",
+    "prompt_ru": "дедушка (полная форма)",
+    "answers": [
+      "grandfather"
+    ],
+    "example_en": "My grandfather has a dog.",
+    "example_ru": "У моего дедушки есть собака.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-08",
+    "unit_id": "u02",
+    "en": "aunt",
+    "ru": "тётя",
+    "prompt_ru": "тётя",
+    "answers": [
+      "aunt"
+    ],
+    "example_en": "My aunt has two children.",
+    "example_ru": "У моей тёти двое детей.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-09",
+    "unit_id": "u02",
+    "en": "uncle",
+    "ru": "дядя",
+    "prompt_ru": "дядя",
+    "answers": [
+      "uncle"
+    ],
+    "example_en": "My uncle has a bike.",
+    "example_ru": "У моего дяди есть велосипед.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u02-10",
+    "unit_id": "u02",
+    "en": "cousin",
+    "ru": "двоюродный брат или сестра",
+    "prompt_ru": "двоюродный брат или сестра (одно слово)",
+    "answers": [
+      "cousin"
+    ],
+    "example_en": "My cousin likes swimming.",
+    "example_ru": "Мой двоюродный брат любит плавать.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-01",
+    "unit_id": "u03",
+    "en": "bread",
+    "ru": "хлеб",
+    "prompt_ru": "хлеб",
+    "answers": [
+      "bread"
+    ],
+    "example_en": "I have bread for lunch.",
+    "example_ru": "Я ем хлеб на обед.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-02",
+    "unit_id": "u03",
+    "en": "cheese",
+    "ru": "сыр",
+    "prompt_ru": "сыр",
+    "answers": [
+      "cheese"
+    ],
+    "example_en": "I like cheese.",
+    "example_ru": "Я люблю сыр.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-03",
+    "unit_id": "u03",
+    "en": "soup",
+    "ru": "суп",
+    "prompt_ru": "суп",
+    "answers": [
+      "soup"
+    ],
+    "example_en": "The soup is hot.",
+    "example_ru": "Суп горячий.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-04",
+    "unit_id": "u03",
+    "en": "rice",
+    "ru": "рис",
+    "prompt_ru": "рис",
+    "answers": [
+      "rice"
+    ],
+    "example_en": "We have rice for lunch.",
+    "example_ru": "Мы едим рис на обед.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-05",
+    "unit_id": "u03",
+    "en": "water",
+    "ru": "вода",
+    "prompt_ru": "вода",
+    "answers": [
+      "water"
+    ],
+    "example_en": "Can I have some water?",
+    "example_ru": "Можно мне воды?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-06",
+    "unit_id": "u03",
+    "en": "sandwich",
+    "ru": "бутерброд",
+    "prompt_ru": "бутерброд (на s)",
+    "answers": [
+      "sandwich"
+    ],
+    "example_en": "I would like a sandwich.",
+    "example_ru": "Я хочу бутерброд.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-07",
+    "unit_id": "u03",
+    "en": "pizza",
+    "ru": "пицца",
+    "prompt_ru": "пицца",
+    "answers": [
+      "pizza"
+    ],
+    "example_en": "This pizza is for us.",
+    "example_ru": "Эта пицца для нас.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-08",
+    "unit_id": "u03",
+    "en": "chicken",
+    "ru": "курица",
+    "prompt_ru": "курица (мясо)",
+    "answers": [
+      "chicken"
+    ],
+    "example_en": "We have chicken for dinner.",
+    "example_ru": "На ужин у нас курица.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u03-09",
+    "unit_id": "u03",
+    "en": "orange juice",
+    "ru": "апельсиновый сок",
+    "prompt_ru": "апельсиновый сок",
+    "answers": [
+      "orange juice"
+    ],
+    "example_en": "Here is your orange juice.",
+    "example_ru": "Вот твой апельсиновый сок.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u03-10",
+    "unit_id": "u03",
+    "en": "menu",
+    "ru": "меню",
+    "prompt_ru": "меню",
+    "answers": [
+      "menu"
+    ],
+    "example_en": "Can I see the menu?",
+    "example_ru": "Можно посмотреть меню?",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-01",
+    "unit_id": "u04",
+    "en": "robot",
+    "ru": "робот",
+    "prompt_ru": "робот",
+    "answers": [
+      "robot"
+    ],
+    "example_en": "My robot can walk.",
+    "example_ru": "Мой робот умеет ходить.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-02",
+    "unit_id": "u04",
+    "en": "doll",
+    "ru": "кукла",
+    "prompt_ru": "кукла",
+    "answers": [
+      "doll"
+    ],
+    "example_en": "The doll is on the bed.",
+    "example_ru": "Кукла лежит на кровати.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-03",
+    "unit_id": "u04",
+    "en": "teddy bear",
+    "ru": "плюшевый медведь",
+    "prompt_ru": "плюшевый медведь",
+    "answers": [
+      "teddy bear"
+    ],
+    "example_en": "This teddy bear is soft.",
+    "example_ru": "Этот плюшевый медведь мягкий.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u04-04",
+    "unit_id": "u04",
+    "en": "train",
+    "ru": "поезд",
+    "prompt_ru": "поезд",
+    "answers": [
+      "train"
+    ],
+    "example_en": "My toy train is red.",
+    "example_ru": "Мой игрушечный поезд красный.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-05",
+    "unit_id": "u04",
+    "en": "plane",
+    "ru": "самолёт",
+    "prompt_ru": "самолёт (короткое слово на p)",
+    "answers": [
+      "plane"
+    ],
+    "example_en": "This toy plane is blue.",
+    "example_ru": "Этот игрушечный самолёт синий.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-06",
+    "unit_id": "u04",
+    "en": "computer",
+    "ru": "компьютер",
+    "prompt_ru": "компьютер",
+    "answers": [
+      "computer"
+    ],
+    "example_en": "The computer is on my desk.",
+    "example_ru": "Компьютер стоит на моём столе.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-07",
+    "unit_id": "u04",
+    "en": "desk",
+    "ru": "письменный стол",
+    "prompt_ru": "письменный стол",
+    "answers": [
+      "desk"
+    ],
+    "example_en": "My desk is by the window.",
+    "example_ru": "Мой письменный стол у окна.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-08",
+    "unit_id": "u04",
+    "en": "lamp",
+    "ru": "лампа",
+    "prompt_ru": "лампа",
+    "answers": [
+      "lamp"
+    ],
+    "example_en": "The lamp is next to the bed.",
+    "example_ru": "Лампа рядом с кроватью.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-09",
+    "unit_id": "u04",
+    "en": "shelf",
+    "ru": "полка",
+    "prompt_ru": "полка",
+    "answers": [
+      "shelf"
+    ],
+    "example_en": "My toys are on the shelf.",
+    "example_ru": "Мои игрушки на полке.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u04-10",
+    "unit_id": "u04",
+    "en": "poster",
+    "ru": "плакат",
+    "prompt_ru": "плакат",
+    "answers": [
+      "poster"
+    ],
+    "example_en": "The poster is on the wall.",
+    "example_ru": "Плакат висит на стене.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-01",
+    "unit_id": "u05",
+    "en": "pet",
+    "ru": "домашний питомец",
+    "prompt_ru": "домашний питомец (одно слово)",
+    "answers": [
+      "pet"
+    ],
+    "example_en": "I have a pet.",
+    "example_ru": "У меня есть питомец.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-02",
+    "unit_id": "u05",
+    "en": "hamster",
+    "ru": "хомяк",
+    "prompt_ru": "хомяк",
+    "answers": [
+      "hamster"
+    ],
+    "example_en": "My hamster is brown.",
+    "example_ru": "Мой хомяк коричневый.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-03",
+    "unit_id": "u05",
+    "en": "rabbit",
+    "ru": "кролик",
+    "prompt_ru": "кролик",
+    "answers": [
+      "rabbit"
+    ],
+    "example_en": "My rabbit has long ears.",
+    "example_ru": "У моего кролика длинные уши.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-04",
+    "unit_id": "u05",
+    "en": "parrot",
+    "ru": "попугай",
+    "prompt_ru": "попугай",
+    "answers": [
+      "parrot"
+    ],
+    "example_en": "The parrot can talk.",
+    "example_ru": "Попугай умеет говорить.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-05",
+    "unit_id": "u05",
+    "en": "snake",
+    "ru": "змея",
+    "prompt_ru": "змея",
+    "answers": [
+      "snake"
+    ],
+    "example_en": "This snake has no legs.",
+    "example_ru": "У этой змеи нет ног.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-06",
+    "unit_id": "u05",
+    "en": "lizard",
+    "ru": "ящерица",
+    "prompt_ru": "ящерица",
+    "answers": [
+      "lizard"
+    ],
+    "example_en": "The lizard is green.",
+    "example_ru": "Ящерица зелёная.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-07",
+    "unit_id": "u05",
+    "en": "tail",
+    "ru": "хвост",
+    "prompt_ru": "хвост",
+    "answers": [
+      "tail"
+    ],
+    "example_en": "My cat has a long tail.",
+    "example_ru": "У моей кошки длинный хвост.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-08",
+    "unit_id": "u05",
+    "en": "wing",
+    "ru": "крыло",
+    "prompt_ru": "крыло",
+    "answers": [
+      "wing"
+    ],
+    "example_en": "The bird hurt its wing.",
+    "example_ru": "Птица повредила крыло.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-09",
+    "unit_id": "u05",
+    "en": "mammal",
+    "ru": "млекопитающее",
+    "prompt_ru": "млекопитающее",
+    "answers": [
+      "mammal"
+    ],
+    "example_en": "A dog is a mammal.",
+    "example_ru": "Собака — млекопитающее.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u05-10",
+    "unit_id": "u05",
+    "en": "reptile",
+    "ru": "рептилия",
+    "prompt_ru": "рептилия (на r)",
+    "answers": [
+      "reptile"
+    ],
+    "example_en": "A snake is a reptile.",
+    "example_ru": "Змея — рептилия.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-01",
+    "unit_id": "u06",
+    "en": "living room",
+    "ru": "гостиная",
+    "prompt_ru": "гостиная (на l)",
+    "answers": [
+      "living room"
+    ],
+    "example_en": "We sit in the living room.",
+    "example_ru": "Мы сидим в гостиной.",
+    "part_of_speech": "именное выражение"
+  },
+  {
+    "id": "u06-02",
+    "unit_id": "u06",
+    "en": "kitchen",
+    "ru": "кухня",
+    "prompt_ru": "кухня",
+    "answers": [
+      "kitchen"
+    ],
+    "example_en": "Mum is in the kitchen.",
+    "example_ru": "Мама на кухне.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-03",
+    "unit_id": "u06",
+    "en": "bedroom",
+    "ru": "спальня",
+    "prompt_ru": "спальня",
+    "answers": [
+      "bedroom"
+    ],
+    "example_en": "I share a bedroom with my sister.",
+    "example_ru": "Я делю спальню с сестрой.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-04",
+    "unit_id": "u06",
+    "en": "bathroom",
+    "ru": "ванная комната",
+    "prompt_ru": "ванная комната",
+    "answers": [
+      "bathroom"
+    ],
+    "example_en": "I brush my teeth in the bathroom.",
+    "example_ru": "Я чищу зубы в ванной.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-05",
+    "unit_id": "u06",
+    "en": "garden",
+    "ru": "сад",
+    "prompt_ru": "сад (около дома)",
+    "answers": [
+      "garden"
+    ],
+    "example_en": "We play in the garden.",
+    "example_ru": "Мы играем в саду.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-06",
+    "unit_id": "u06",
+    "en": "sofa",
+    "ru": "диван",
+    "prompt_ru": "диван (на s)",
+    "answers": [
+      "sofa"
+    ],
+    "example_en": "The cat sleeps on the sofa.",
+    "example_ru": "Кошка спит на диване.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-07",
+    "unit_id": "u06",
+    "en": "mirror",
+    "ru": "зеркало",
+    "prompt_ru": "зеркало",
+    "answers": [
+      "mirror"
+    ],
+    "example_en": "There is a mirror by the door.",
+    "example_ru": "У двери есть зеркало.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-08",
+    "unit_id": "u06",
+    "en": "fridge",
+    "ru": "холодильник",
+    "prompt_ru": "холодильник (короткое слово на f)",
+    "answers": [
+      "fridge"
+    ],
+    "example_en": "The milk is in the fridge.",
+    "example_ru": "Молоко в холодильнике.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-09",
+    "unit_id": "u06",
+    "en": "cupboard",
+    "ru": "шкафчик",
+    "prompt_ru": "шкафчик (обычно на кухне, на c)",
+    "answers": [
+      "cupboard"
+    ],
+    "example_en": "The cups are in the cupboard.",
+    "example_ru": "Чашки в шкафчике.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u06-10",
+    "unit_id": "u06",
+    "en": "floor",
+    "ru": "пол",
+    "prompt_ru": "пол (в комнате)",
+    "answers": [
+      "floor"
+    ],
+    "example_en": "The ball is on the floor.",
+    "example_ru": "Мяч лежит на полу.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-01",
+    "unit_id": "u07",
+    "en": "football",
+    "ru": "футбол",
+    "prompt_ru": "футбол (британский вариант)",
+    "answers": [
+      "football"
+    ],
+    "example_en": "I play football with my friends.",
+    "example_ru": "Я играю в футбол с друзьями.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-02",
+    "unit_id": "u07",
+    "en": "basketball",
+    "ru": "баскетбол",
+    "prompt_ru": "баскетбол",
+    "answers": [
+      "basketball"
+    ],
+    "example_en": "We play basketball after school.",
+    "example_ru": "Мы играем в баскетбол после школы.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u07-03",
+    "unit_id": "u07",
+    "en": "swim",
+    "ru": "плавать",
+    "prompt_ru": "плавать",
+    "answers": [
+      "swim"
+    ],
+    "example_en": "I swim on Sundays.",
+    "example_ru": "Я плаваю по воскресеньям.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u07-04",
+    "unit_id": "u07",
+    "en": "draw",
+    "ru": "рисовать",
+    "prompt_ru": "рисовать (карандашом)",
+    "answers": [
+      "draw"
+    ],
+    "example_en": "I draw animals.",
+    "example_ru": "Я рисую животных.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u07-05",
+    "unit_id": "u07",
+    "en": "dance",
+    "ru": "танцевать",
+    "prompt_ru": "танцевать",
+    "answers": [
+      "dance"
+    ],
+    "example_en": "I like to dance.",
+    "example_ru": "Я люблю танцевать.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u07-06",
+    "unit_id": "u07",
+    "en": "read",
+    "ru": "читать",
+    "prompt_ru": "читать",
+    "answers": [
+      "read"
+    ],
+    "example_en": "I read after lunch.",
+    "example_ru": "Я читаю после обеда.",
+    "part_of_speech": "глагол"
+  },
+  {
+    "id": "u07-07",
+    "unit_id": "u07",
+    "en": "ride a bike",
+    "ru": "ездить на велосипеде",
+    "prompt_ru": "ездить на велосипеде (на r)",
+    "answers": [
+      "ride a bike"
+    ],
+    "example_en": "I ride a bike in the park.",
+    "example_ru": "Я катаюсь на велосипеде в парке.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u07-08",
+    "unit_id": "u07",
+    "en": "fly a kite",
+    "ru": "запускать воздушного змея",
+    "prompt_ru": "запускать воздушного змея",
+    "answers": [
+      "fly a kite"
+    ],
+    "example_en": "We fly a kite on windy days.",
+    "example_ru": "Мы запускаем змея в ветреные дни.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u07-09",
+    "unit_id": "u07",
+    "en": "play chess",
+    "ru": "играть в шахматы",
+    "prompt_ru": "играть в шахматы",
+    "answers": [
+      "play chess"
+    ],
+    "example_en": "I play chess with Dad.",
+    "example_ru": "Я играю в шахматы с папой.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u07-10",
+    "unit_id": "u07",
+    "en": "play the guitar",
+    "ru": "играть на гитаре",
+    "prompt_ru": "играть на гитаре",
+    "answers": [
+      "play the guitar"
+    ],
+    "example_en": "I play the guitar at home.",
+    "example_ru": "Я играю на гитаре дома.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u08-01",
+    "unit_id": "u08",
+    "en": "Monday",
+    "ru": "понедельник",
+    "prompt_ru": "понедельник",
+    "answers": [
+      "Monday"
+    ],
+    "example_en": "I have maths on Monday.",
+    "example_ru": "В понедельник у меня математика.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-02",
+    "unit_id": "u08",
+    "en": "Friday",
+    "ru": "пятница",
+    "prompt_ru": "пятница",
+    "answers": [
+      "Friday"
+    ],
+    "example_en": "We have English on Friday.",
+    "example_ru": "В пятницу у нас английский.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-03",
+    "unit_id": "u08",
+    "en": "Sunday",
+    "ru": "воскресенье",
+    "prompt_ru": "воскресенье",
+    "answers": [
+      "Sunday"
+    ],
+    "example_en": "I visit my grandmother on Sunday.",
+    "example_ru": "В воскресенье я навещаю бабушку.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-04",
+    "unit_id": "u08",
+    "en": "morning",
+    "ru": "утро",
+    "prompt_ru": "утро",
+    "answers": [
+      "morning"
+    ],
+    "example_en": "I drink milk in the morning.",
+    "example_ru": "Утром я пью молоко.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-05",
+    "unit_id": "u08",
+    "en": "afternoon",
+    "ru": "время после полудня",
+    "prompt_ru": "время после полудня (одно слово)",
+    "answers": [
+      "afternoon"
+    ],
+    "example_en": "We play outside in the afternoon.",
+    "example_ru": "После обеда мы играем на улице.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-06",
+    "unit_id": "u08",
+    "en": "evening",
+    "ru": "вечер",
+    "prompt_ru": "вечер",
+    "answers": [
+      "evening"
+    ],
+    "example_en": "I read in the evening.",
+    "example_ru": "Я читаю вечером.",
+    "part_of_speech": "существительное"
+  },
+  {
+    "id": "u08-07",
+    "unit_id": "u08",
+    "en": "get up",
+    "ru": "вставать с кровати",
+    "prompt_ru": "вставать с кровати (два слова)",
+    "answers": [
+      "get up"
+    ],
+    "example_en": "I get up at seven.",
+    "example_ru": "Я встаю в семь.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u08-08",
+    "unit_id": "u08",
+    "en": "have breakfast",
+    "ru": "завтракать",
+    "prompt_ru": "завтракать (с глаголом have)",
+    "answers": [
+      "have breakfast"
+    ],
+    "example_en": "I have breakfast with my family.",
+    "example_ru": "Я завтракаю с семьёй.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u08-09",
+    "unit_id": "u08",
+    "en": "go to school",
+    "ru": "ходить в школу",
+    "prompt_ru": "ходить в школу (на g)",
+    "answers": [
+      "go to school"
+    ],
+    "example_en": "We go to school at eight.",
+    "example_ru": "Мы идём в школу в восемь.",
+    "part_of_speech": "глагольное выражение"
+  },
+  {
+    "id": "u08-10",
+    "unit_id": "u08",
+    "en": "go to bed",
+    "ru": "ложиться спать",
+    "prompt_ru": "ложиться спать (на g)",
+    "answers": [
+      "go to bed"
+    ],
+    "example_en": "I go to bed at nine.",
+    "example_ru": "Я ложусь спать в девять.",
+    "part_of_speech": "глагольное выражение"
+  }
+]

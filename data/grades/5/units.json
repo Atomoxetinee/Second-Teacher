@@ -1,0 +1,102 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — School days",
+    "title_ru": "Школьные дни",
+    "title_en": "School days",
+    "topics": [
+      "Школьные дни"
+    ]
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — That's me!",
+    "title_ru": "Рассказ о себе",
+    "title_en": "That's me!",
+    "topics": [
+      "Рассказ о себе"
+    ]
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — My home, my castle",
+    "title_ru": "Мой дом",
+    "title_en": "My home, my castle",
+    "topics": [
+      "Мой дом"
+    ]
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — Family ties",
+    "title_ru": "Семья",
+    "title_en": "Family ties",
+    "topics": [
+      "Семья"
+    ]
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — World animals",
+    "title_ru": "Животные мира",
+    "title_en": "World animals",
+    "topics": [
+      "Животные мира"
+    ]
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Round the clock",
+    "title_ru": "Распорядок дня",
+    "title_en": "Round the clock",
+    "topics": [
+      "Распорядок дня"
+    ]
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — In all weathers",
+    "title_ru": "Погода",
+    "title_en": "In all weathers",
+    "topics": [
+      "Погода"
+    ]
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — Special days",
+    "title_ru": "Особые дни",
+    "title_en": "Special days",
+    "topics": [
+      "Особые дни"
+    ]
+  },
+  {
+    "id": "u09",
+    "number": 9,
+    "title": "Module 9 — Modern living",
+    "title_ru": "Современная жизнь",
+    "title_en": "Modern living",
+    "topics": [
+      "Современная жизнь"
+    ]
+  },
+  {
+    "id": "u10",
+    "number": 10,
+    "title": "Module 10 — Holidays",
+    "title_ru": "Каникулы",
+    "title_en": "Holidays",
+    "topics": [
+      "Каникулы"
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — Socialising",
+    "topics": [
+      "знакомства",
+      "характер",
+      "язык тела"
+    ],
+    "title_ru": "Общение",
+    "title_en": "Socialising"
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — Food & Shopping",
+    "topics": [
+      "питание",
+      "приготовление блюд",
+      "магазины"
+    ],
+    "title_ru": "Еда и покупки",
+    "title_en": "Food & Shopping"
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — Great Minds",
+    "topics": [
+      "учёные",
+      "изобретатели",
+      "открытия"
+    ],
+    "title_ru": "Великие умы",
+    "title_en": "Great Minds"
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — Be Yourself",
+    "topics": [
+      "самооценка",
+      "одежда",
+      "индивидуальный стиль"
+    ],
+    "title_ru": "Внешность и самооценка",
+    "title_en": "Be Yourself"
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — Global Issues",
+    "topics": [
+      "стихийные бедствия",
+      "их последствия",
+      "помощь"
+    ],
+    "title_ru": "Глобальные проблемы",
+    "title_en": "Global Issues"
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Culture Exchanges",
+    "topics": [
+      "виды отдыха",
+      "поездки",
+      "знакомство с другими странами"
+    ],
+    "title_ru": "Путешествия и культурный обмен",
+    "title_en": "Culture Exchanges"
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — Education",
+    "topics": [
+      "учёба",
+      "гаджеты",
+      "цифровые привычки"
+    ],
+    "title_ru": "Образование",
+    "title_en": "Education"
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — Pastimes",
+    "topics": [
+      "хобби",
+      "необычные виды спорта",
+      "спорт в команде"
+    ],
+    "title_ru": "Увлечения",
+    "title_en": "Pastimes"
+  }
+]

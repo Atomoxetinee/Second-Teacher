@@ -1,0 +1,121 @@
+[
+  {
+    "id": "u01",
+    "number": 1,
+    "title": "Module 1 — Who’s who?",
+    "topics": [
+      "члены семьи и внешность",
+      "удостоверения и документы",
+      "страны и национальности"
+    ],
+    "title_ru": "Семья и знакомство",
+    "title_en": "Who’s who?"
+  },
+  {
+    "id": "u02",
+    "number": 2,
+    "title": "Module 2 — Here we are!",
+    "topics": [
+      "поздравления и календарь",
+      "комнаты и мебель",
+      "виды магазинов"
+    ],
+    "title_ru": "Дом, дни рождения и район",
+    "title_en": "Here we are!"
+  },
+  {
+    "id": "u03",
+    "number": 3,
+    "title": "Module 3 — Getting around",
+    "topics": [
+      "средства передвижения и безопасность",
+      "омонимы",
+      "известные спортсмены"
+    ],
+    "title_ru": "Транспорт и дорога",
+    "title_en": "Getting around"
+  },
+  {
+    "id": "u04",
+    "number": 4,
+    "title": "Module 4 — Day after day",
+    "topics": [
+      "повседневные дела",
+      "телепередачи",
+      "дни и время"
+    ],
+    "title_ru": "Распорядок дня",
+    "title_en": "Day after day"
+  },
+  {
+    "id": "u05",
+    "number": 5,
+    "title": "Module 5 — Feasts",
+    "topics": [
+      "подготовка к празднику",
+      "празднование",
+      "занятия на фестивале"
+    ],
+    "title_ru": "Праздники",
+    "title_en": "Feasts"
+  },
+  {
+    "id": "u06",
+    "number": 6,
+    "title": "Module 6 — Leisure activities",
+    "topics": [
+      "увлечения и предпочтения",
+      "игры и их правила"
+    ],
+    "title_ru": "Увлечения и игры",
+    "title_en": "Leisure activities"
+  },
+  {
+    "id": "u07",
+    "number": 7,
+    "title": "Module 7 — Now & then",
+    "topics": [
+      "описание мест",
+      "чувства и впечатления",
+      "биография"
+    ],
+    "title_ru": "Места, истории и биографии",
+    "title_en": "Now & then"
+  },
+  {
+    "id": "u08",
+    "number": 8,
+    "title": "Module 8 — House Rules",
+    "topics": [
+      "виды жилья",
+      "городские места",
+      "правила проживания"
+    ],
+    "title_ru": "Жильё и город",
+    "title_en": "House Rules"
+  },
+  {
+    "id": "u09",
+    "number": 9,
+    "title": "Module 9 — Food & Refreshments",
+    "topics": [
+      "еда и напитки",
+      "вкусы и блюда",
+      "кулинарные действия"
+    ],
+    "title_ru": "Еда и готовка",
+    "title_en": "Food & Refreshments"
+  },
+  {
+    "id": "u10",
+    "number": 10,
+    "title": "Module 10 — Holiday Time",
+    "topics": [
+      "занятия на каникулах",
+      "прилагательные на -y",
+      "занятия на выходных"
+    ],
+    "title_ru": "Каникулы и выходные",
+    "title_en": "Holiday Time"
+  }
+]
